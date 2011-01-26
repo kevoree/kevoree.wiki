@@ -5,6 +5,7 @@ Getting Started with Kevoree
 ## Quick start !
 
 ** Requirement: **
+
   *  Apache Maven (version >= 2.2.1, installation <http://maven.apache.org/> )
   *  Android SDK
   *  Rooted android device
