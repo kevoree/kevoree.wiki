@@ -3,7 +3,7 @@ Getting Started with Kevoree
    Kevoree is a component platform, the best way to evaluate it is to define your own component. Let's have a look to Kevoree tools in order to realize it.
 
 ## Quick start !
-A quick and dirty solution in order to do a frist proof of concept.
+A quick and dirty solution in order to do a first proof of concept.
 
 ** Requirement: **
 
