@@ -18,7 +18,7 @@ mvn archetype:create \
   -DarchetypeGroupId=org.apache.maven.archetypes \
   -DgroupId=com.mycompany \
   -DartifactId=com.mycompany.kevoreelibraryName
-</pre><code>
+</code></pre>
 
 2.   Add Kevoree repository to your pom.xml file
 
@@ -29,7 +29,7 @@ mvn archetype:create \
             <url>https://github.com/dukeboard/kevoree/tree/master/embedded-repo</url>
        </repository>
    </repositories>
-</pre><code>
+</code></pre>
 
 ## Maven integrated
 
