@@ -22,13 +22,13 @@ mvn archetype:create \
 
 2.   Add Kevoree repository to your pom.xml file
 
-<pre><code>
-   <repositories>
-       <repository>
-            <id>kevoree-github</id>
-            <url>https://github.com/dukeboard/kevoree/tree/master/embedded-repo</url>
-       </repository>
-   </repositories>
+        <pre><code>
+<repositories>
+ <repository>
+  <id>kevoree-github</id>
+  <url>https://github.com/dukeboard/kevoree/tree/master/embedded-repo</url>
+ </repository>
+</repositories>
 </code></pre>
 
 ## Maven integrated
