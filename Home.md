@@ -1,7 +1,3 @@
 Welcome to the kevoree wiki!
 
-<pre>
-<code>
-define my bloc
-</code>
-</pre>
+[[Getting Started|Getting Started]]
