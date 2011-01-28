@@ -25,7 +25,7 @@ mvn archetype:create \
     <repositories>
      <repository>
       <id>kevoree-github</id>
-      <url>https://github.com/dukeboard/kevoree/tree/master/embedded-repo</url>
+      <url>https://github.com/dukeboard/kevoree/raw/master/embedded-repo</url>
      </repository>
     </repositories>
 
