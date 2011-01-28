@@ -5,7 +5,7 @@ Nodes communicates with each others through a node network
 
 
 ## Component
-A component is a closed entity, part a a system, that has responsibility. In practice it is similar to an object class. That means type relationships such as inheritance or composition are possible between components.
+A component is a closed entity, part of a system, that has responsibility. In practice it is similar to an object class. That means type relationships such as inheritance or composition are possible between components.
 
 Example :
 
