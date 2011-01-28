@@ -36,6 +36,17 @@ Download standalone kevoree runtime jar file
 
     https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
+And Kevoree standalone editor
+
+    https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT/org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
+
+An start it using
+
+    java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+
+   java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
+
+
 
 
 ## Maven integrated
