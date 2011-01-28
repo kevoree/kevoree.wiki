@@ -44,7 +44,9 @@ An start it using
 
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
-   java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
+And
+
+    java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
 
 
 
