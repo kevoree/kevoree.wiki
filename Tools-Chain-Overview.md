@@ -2,6 +2,8 @@ An overview of the ART2 tooling chain is represented on the below picture.
 Components code is enriched with java annotations that describe the Kerovee specificities of each component.
 Kerovee annotations are described in page ...
 
+_picture to be put on github!!!_
+
 ![tools chain](http://sailfast.irisa.fr/EnTiMidV3tutorial.jpg)
 
 The Kerovee UI editor allows
