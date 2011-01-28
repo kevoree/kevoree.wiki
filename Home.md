@@ -2,6 +2,6 @@ Welcome to the kevoree wiki!
 
 [[Getting Started|Getting Started]]
 
-[[Tool Chain Overview|Tool Chain Overview]]
+[[Tools Chain Overview|Tools Chain Overview]]
 
 [[Component model|Component model]]
