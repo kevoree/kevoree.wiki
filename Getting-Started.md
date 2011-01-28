@@ -34,7 +34,7 @@ New start a new node
 
 Download standalone kevoree runtime jar file
 
-    https://github.com/dukeboard/kevoree/blob/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+    https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
 
 
