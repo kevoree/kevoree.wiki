@@ -3,15 +3,13 @@ Getting Started with Kevoree
    Kevoree is a component platform, the best way to evaluate it is to define your own component. Let's have a look to Kevoree tools in order to realize it.
 
 ## Quick start !
-A quick and dirty solution in order to do a first proof of concept.
+A quick solution in order to do a first 'Hello World' component on a standalone node (your workstation).
 
 ** Requirement: **
 
   *  Apache Maven (version >= 2.2.1, installation <http://maven.apache.org/> )
-  *  Android SDK
-  *  Rooted android device
-
-1.   Create maven project (command line or with your favorite IDE
+  
+1. Create maven project (command line or with your favorite IDE)
 
 <pre><code>
 mvn archetype:create \
@@ -20,7 +18,7 @@ mvn archetype:create \
   -DartifactId=com.mycompany.kevoreelibraryName
 </code></pre>
 
-2.   Add Kevoree repository to your pom.xml file
+1. Add Kevoree repository to your pom.xml file
 
     <repositories>
      <repository>
@@ -29,24 +27,60 @@ mvn archetype:create \
      </repository>
     </repositories>
 
+1. Add Kevoree root component to your pom.xml file
 
-New start a new node
+    <parent>
+        <artifactId>org.kevoree.library.root</artifactId>
+        <groupId>org.kevoree.library</groupId>
+        <version>2.2.1-SNAPSHOT</version>
+    </parent>
+
+1. Create a component : create a java class with the following source code:
+<pre><code>
+    package your.package.name;
+    import org.kevoree.annotation.*;
+    import org.kevoree.framework.AbstractComponentType;
+    @DictionaryType({@DictionaryAttribute(name="name",defaultValue="World",optional=true)})
+    @ComponentType
+    public class ComponentA extends AbstractComponentType  {
+        @Start
+        public void start() {
+            System.out.println("Hello " + getDictionary().get("name"));
+        }
+    
+        @Stop
+        public void stop() {
+            System.out.println("Stop");
+        }
+    }
+</code></pre>
+
+1. Build your newly created package
+
+1. New start a new node
 
 Download standalone kevoree runtime jar file
 
     https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
-And Kevoree standalone editor
+and start it
+    java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+
+1. Create a configuration with the graphical editor
+Download the editor
 
     https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT/org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
 
-An start it using
-
-    java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
-
-And
-
+And start it 
     java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
+
+* Click on 'Add node' to create a node in your configuration
+
+* Click on LoadLib to load the jar file containing your newly created component. Your component appears on the left of the editor
+
+* Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
+
+* click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node.
 
 
 
