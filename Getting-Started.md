@@ -9,8 +9,7 @@ A quick solution in order to do a first 'Hello World' component on a standalone 
 
   *  Apache Maven (version >= 2.2.1, installation <http://maven.apache.org/> )
 
-Step 1. Create maven project (command line or with your favorite IDE)
-
+**Step 1.** Create maven project (command line or with your favorite IDE)
 <pre><code>
 mvn archetype:create \
   -DarchetypeGroupId=org.apache.maven.archetypes \
@@ -19,7 +18,6 @@ mvn archetype:create \
 </code></pre>
 
 Add Kevoree repository to your pom.xml file
-
     <repositories>
      <repository>
       <id>kevoree-github</id>
@@ -28,14 +26,15 @@ Add Kevoree repository to your pom.xml file
     </repositories>
 
 Add Kevoree root component to your pom.xml file
-
     <parent>
         <artifactId>org.kevoree.library.root</artifactId>
         <groupId>org.kevoree.library</groupId>
         <version>2.2.1-SNAPSHOT</version>
     </parent>
 
-Step 2. Create a component in your maven project: create a java class with the following source code:
+**Step 2.** Create a component in your maven project
+
+Create a java class with the following source code:
 <pre><code>
     package your.package.name;
     import org.kevoree.annotation.*;
@@ -50,28 +49,28 @@ Step 2. Create a component in your maven project: create a java class with the f
     
         @Stop
         public void stop() {
-            System.out.println("Stop");
+            System.out.println("Bye");
         }
     }
 </code></pre>
 
-Step 3. Build your newly created package
+**Step 3.** Build your newly created package
+    mvn clean install
 
-Step 4. Start a kevoree node on your workstation
+**Step 4.** Start a kevoree node on your workstation
 
 Download standalone kevoree runtime jar file
-
     https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
 and start it
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
-Step 5. Create a configuration with the graphical editor
-Download the editor
+**Step 5.** Create a configuration with the graphical editor.
 
+Download the editor
     https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT/org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
 
-And start it 
+and start it 
     java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
 
 * Click on 'Add node' to create a node in your configuration
@@ -79,12 +78,7 @@ And start it
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node.
 
-Step 6. Change your configuration and push it again on your node: for example delete the component, create several component, etc...
+**Step 6.** Change your configuration and push it again on your node.
 
+For example try to delete the component, create several components, etc...
 
-
-## Maven integrated
-
-## Netbeans integrated
-
-## Eclipse integrated
