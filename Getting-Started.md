@@ -1,9 +1,11 @@
 Getting Started with Kevoree
 
-   Kevoree is a component platform, the best way to evaluate it is to define your own component. Let's have a look to Kevoree tools in order to realize it.
+   Kevoree is a component platform, the best way to evaluate it is to define your own component. 
+
+Let's have a look to Kevoree tools in order to realize it.
 
 ## Quick start !
-A quick solution in order to do a first 'Hello World' component on a standalone node (your workstation).
+A quick solution in order to do a first 'Hello World' component on a standalone node (on your your workstation).
 
 ** Requirement: **
 
