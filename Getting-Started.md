@@ -62,7 +62,8 @@ Create a java class with the following source code:
 **Step 4.** Start a kevoree node on your workstation
 
 Download latest standalone kevoree runtime jar file from
-   https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-20110201.120945-1.jar
+   
+    https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-20110201.120945-1.jar
 
 
 and start it
