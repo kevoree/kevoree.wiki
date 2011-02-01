@@ -63,8 +63,7 @@ Create a java class with the following source code:
 
 Download latest standalone kevoree runtime jar file from
    
-    https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT/org.kevoree.platform.osgi.standalone-2.2.1-20110201.120945-1.jar
-
+    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT?raw=true
 
 and start it
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
@@ -72,7 +71,8 @@ and start it
 **Step 5.** Create a configuration with the graphical editor.
 
 Download the latest jar editor from
-    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT
+
+    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT?raw=true
 
 and start it 
     java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
