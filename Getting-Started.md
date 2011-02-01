@@ -70,8 +70,8 @@ and start it
 
 **Step 5.** Create a configuration with the graphical editor.
 
-Download the editor
-    https://github.com/dukeboard/kevoree/raw/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT/org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
+Download the latest jar editor from
+    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT
 
 and start it 
     java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
