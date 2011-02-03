@@ -68,6 +68,9 @@ Download latest standalone kevoree runtime jar file from
 and start it
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
+Note: to start a node with a specific name, for example "NyNode1" you should use this command
+    java -Dnode.name="NyNode1" -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+
 **Step 5.** Create a configuration with the graphical editor.
 
 Download the latest jar editor from
