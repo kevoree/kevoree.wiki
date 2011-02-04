@@ -73,14 +73,9 @@ Note: to start a node with a specific name, for example "NyNode1" you should use
 
 **Step 5.** Create a configuration with the graphical editor.
 
-Download the latest jar editor from
+Launch the configuration editor with the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeEditor.jnlp]]
 
-    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/2.2.1-SNAPSHOT?raw=true
-
-and start it 
-    java -jar org.kevoree.tools.ui.editor.standalone-2.2.1-SNAPSHOT.jar
-
-* Click on 'Add node' to create a node in your configuration
+* Click on 'Add node' to create a node in your configuration, eventaully change node name and IP address
 * Click on LoadLib to load the jar file containing your newly created component. Your component appears on the left of the editor
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node.
