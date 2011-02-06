@@ -5,3 +5,5 @@ Welcome to the kevoree wiki!
 [[Tools Chain Overview|Tools Chain Overview]]
 
 [[Component model|Component model]]
+
+[[Annotations|Annotations]]
