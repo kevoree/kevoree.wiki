@@ -56,10 +56,41 @@ Create a java class with the following source code:
     }
 </code></pre>
 
-**Step 3.** Build your newly created package
+**Step 3.** Install a server for Bundle provisionning
+
+Bundles will be provisioned on your Kevoree node using maven URIs. 
+Thus a repository needs to be available. 
+In this tutorial we use your PC, and your local maven repository (directory <user>/.m2/repository). 
+
+For that you need first to install a web server on your PC.
+
+For windows user, TinyWeb (http://www.ritlabs.com/en/products/tinyweb/) can be used.
+
+> <TinyWeb path>tiny  C:\Users\<user>\.m2\repository
+
+For linux or mac users …. TBC
+
+You also need to set the **kevoree.repositories** property in your maven environmment.
+
+For instance add in your .m2/settings.xml file:
+
+    <profiles>
+        <profile>
+            <id>use-kevoree</id>
+            <properties>
+                <kevoree.repositories>http://<you repository server address></kevoree.repositories>
+            </properties>
+        </profile>
+    </profiles>
+
+    <activeProfiles>
+        <activeProfile>use-kevoree</activeProfile>
+    </activeProfiles>
+
+**Step 4.** Build your newly created package
     mvn clean install
 
-**Step 4.** Start a kevoree node on your workstation
+**Step 5.** Start a kevoree node on your workstation
 
 Download latest standalone kevoree runtime jar file from
    
@@ -68,19 +99,21 @@ Download latest standalone kevoree runtime jar file from
 and start it
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
-Note: to start a node with a specific name, for example "NyNode1" you should use this command
-    java -Dnode.name="NyNode1" -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+Note: to start a node with a specific name, for example "MyNode1" you should use this command
+    java -Dnode.name="MyNode1" -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
-**Step 5.** Create a configuration with the graphical editor.
+You can also use the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeRuntime.jnlp]]
+
+**Step 6.** Create a configuration with the graphical editor.
 
 Launch the configuration editor with the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeEditor.jnlp]]
 
-* Click on 'Add node' to create a node in your configuration, eventaully change node name and IP address
+* Click on 'Add node' to create a node in your configuration, eventually change node name and IP address
 * Click on LoadLib to load the jar file containing your newly created component. Your component appears on the left of the editor
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node.
 
-**Step 6.** Change your configuration and push it again on your node.
+**Step 7.** Change your configuration and push it again on your node.
 
 For example try to delete the component, create several components, etc...
 
