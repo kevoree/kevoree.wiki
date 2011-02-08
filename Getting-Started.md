@@ -92,17 +92,19 @@ For instance add in your .m2/settings.xml file:
 
 **Step 5.** Start a kevoree node on your workstation
 
-Download latest standalone kevoree runtime jar file from
+You can use the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeRuntime.jnlp]].
+
+It will start a Kevoree node with a console bound to the Felix shell.
+
+You can also download the latest standalone kevoree runtime jar file from
    
     https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT?raw=true
 
-and start it
+and start it manually
     java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
 
 Note: to start a node with a specific name, for example "MyNode1" you should use this command
     java -Dnode.name="MyNode1" -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
-
-You can also use the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeRuntime.jnlp]]
 
 **Step 6.** Create a configuration with the graphical editor.
 
