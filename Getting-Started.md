@@ -21,11 +21,17 @@ mvn archetype:create \
 
 Add Kevoree repository to your pom.xml file
     <repositories>
-     <repository>
-      <id>kevoree-github</id>
-      <url>https://github.com/dukeboard/kevoree/raw/master/embedded-repo</url>
-     </repository>
+        <repository>
+            <id>kevoree-github</id>
+            <url>http://dukeboard.github.com/kevoree/maven/</url>
+        </repository>
     </repositories>
+    <pluginRepositories>
+        <pluginRepository>
+            <id>plugin.kevoree-github</id>
+            <url>http://dukeboard.github.com/kevoree/maven/</url>
+        </pluginRepository>
+    </pluginRepositories>
 
 Add Kevoree root component to your pom.xml file
     <parent>
