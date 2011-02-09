@@ -16,9 +16,8 @@ To do so, you just have to place an annotation `@InheritsContractFrom(class : Cl
 A component definition can aggregate contracts from 1 or more component(s) type(s).
 
 
-<font color=orange>
-##WARNINGS
-</font>
+
+##<font color=orange>WARNINGS</font>
 This mechanism is strictly identical to the java interface implementation. This means that if the inherited component contract evolves, the contract of components that inherits from it evolves also.    
 To control this natural evolution, two solutions:  
 1) Do specify the library version of the inherited component used    
@@ -66,16 +65,13 @@ public class TempSensorComponent extends SayHelloFragment {
 
 A component type can also inherit from another component type.
 
-<font color=orange>
-##WARNINGS
-</font>
+##<font color=orange>WARNINGS</font>
 Being based on the Java inheritance mechanism, it is **not possible** to inherit from more than one component.  
 To get rid of this issue, please consider using the Kevoree [Slots](#slots) mechanism.
 
 ##_**Status**_ 
 <font color=RED>
-Not implemented yet.  
-
+Not implemented yet.
 </font>    
 [Back on top](#top)
 
