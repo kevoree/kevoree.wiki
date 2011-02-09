@@ -78,7 +78,7 @@ Not implemented yet.
 CheckCase of @ComponentFragment of java interfaces
 </font>    
 
-#Composition By Slots (CBS) <a name="#slots" />
+#Composition By Slots (CBS) <a name="slots" />
 
 ## Static (instance spécifique et nomée)   
 `@Slot(class :ComponentType, name :String)`
