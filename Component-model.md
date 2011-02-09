@@ -62,6 +62,7 @@ Example:
 
 #### Concurrency model
 Each component port has its own concurrency context.
+
 TBC NoneConcurrency port feature ??
 
 ## ComponentFragment
@@ -77,7 +78,10 @@ Example:
     public class XY extends abstractNamedComponent { // will inherit from dictionnary and port definition of abstractNamedComponent 
     }
 
+## Channel type - channel instance
+With Kevoree port to port binding is forbidden. The Channel instances are the medium that allows to bind ports and thus that carry the binding semantics.
 
-## ChannelType
-With Kevoree port to port binding is forbidden. The Channel Types are the medium that allows to bind ports, and thus that carry the binding semantics.
+Channel instances are deployed by fragments: one fragment on each node using FIFO semantics. ChannelFragment communicate with local ports but nor with remote ports.
+
+Kevoree is delivered with a library of ChannelFragment (org.kevoree.library.defaultChannels). For specific purposes other channels can be written.
 
