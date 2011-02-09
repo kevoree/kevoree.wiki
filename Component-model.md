@@ -7,6 +7,10 @@ Nodes communicates with each others through a node network
 ## Component
 A component is a closed entity, part of a system, that has responsibility. In practice it is similar to an object class. That means type relationships such as inheritance or composition are possible between components.
 
+Note: A model is extracted from the code thanks to Java annotations. 
+All Kevoree annotations are described in the page [[Annotations|Annotations]].
+The examples shown below use these annotations.
+
 Example :
 
     @ComponentType
@@ -23,8 +27,6 @@ Example :
     }
 
 ### Component features
-#### ThirdParty dependancy
-TBC
 
 #### Dictionary
 A component definition can contain parameters that are grouped in a dictionary. These parameters allows a first level of configuration. They can be optionally typed (really ?), they can be optional or mandatory, and they can be dynamically changed.
@@ -44,10 +46,9 @@ Example :
 By default, several types of port exist:
 
 - message port: asynchronous
-- broadcast message port
 - service port: synchronous
 
-A component can have required ports (or input port) and provided ports (or output port).
+A component can have required ports (or input ports) and provided ports (or output ports).
 
 Example:
     @Requires({
@@ -58,3 +59,25 @@ Example:
         @ProvidedPort(name = "on", type = PortType.MESSAGE),
         @ProvidedPort(name = "uiService", className = HomeDrawingService.class)
     })
+
+#### Concurrency model
+Each component port has its own concurrency context.
+TBC NoneConcurrency port feature ??
+
+## ComponentFragment
+A component fragment is an abstract component type that can be used to build inheritance and composition relationship.
+
+Example:
+    @DictionaryType({ @DictionaryAttribute(name = "name") })
+    @ComponentFragment
+    public abstract class abstractNamedComponent extends AbstractComponent {
+    }
+
+    @ComponentType
+    public class XY extends abstractNamedComponent { // will inherit from dictionnary and port definition of abstractNamedComponent 
+    }
+
+
+## ChannelType
+With Kevoree port to port binding is forbidden. The Channel Types are the medium that allows to bind ports, and thus that carry the binding semantics.
+
