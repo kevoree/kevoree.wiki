@@ -33,7 +33,7 @@ Add Kevoree repository to your pom.xml file
         </pluginRepository>
     </pluginRepositories>
 
-Add dependencie and plugins to your pom.xml file
+Add dependencies and plugins to your pom.xml file
     <dependencies>
         <dependency>
             <groupId>org.kevoree</groupId>
