@@ -8,4 +8,4 @@ Welcome to the kevoree wiki!
 
 [[Annotations|Annotations]]
 
-[[API]]
+[[Programming notes|Programming notes]]
