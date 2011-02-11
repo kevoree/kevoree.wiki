@@ -42,7 +42,7 @@ Can be used to group logically component types and component fragments. A librar
 Specifies an output port of a component type or of a component fragment.
 A required port can be of type MESSAGE or SERVICE (default), optional or not (default).
 A SERVICE port can be specialized by an interface. 
-By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[API]] for more details.
+By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[Programming notes]] for more details.
 
 <font color=RED>_filter, async not used ?_</font>
 
