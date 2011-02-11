@@ -130,7 +130,7 @@ Indicates the method that is called when a provided port is triggered.
 When the port is a service port associated to an interface, the method of the interface has to be specified.
 
     @Port(name = "p1", method = "m1")
-    public void triggerp1m1(final Object msg) {
+    public void m(final Object msg) {
         ...
     }
 
