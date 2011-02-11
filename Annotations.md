@@ -44,7 +44,7 @@ A required port can be of type MESSAGE or SERVICE (default), optional or not (de
 A SERVICE port can be specialized by an interface. 
 By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[API]] for more details.
 
-TBC : filter, async
+<font color=RED>_filter, async not used ?_</font>
 
     @RequiredPort(name = "p1", type = PortType.MESSAGE)
     @RequiredPort(name = "p2", type = PortType.SERVICE, className = <interfaceName>.class, optional = true)
@@ -60,7 +60,7 @@ Specifies an input port of a component type or a component fragment.
 
 A provided port can be of type MESSAGE or SERVICE (default).
 
-TBC : filter, async
+<font color=RED>_filter, async not used ?_</font>
 
 **@Provides**
 
