@@ -7,13 +7,15 @@ Specifies a Kevoree component type.
     ...
     }
 
+
 **@ComponentFragment**
 
-Specifies an abstract component type, from that a Kevoree component can extend.
+Specifies an abstract component type, from which a Kevoree component type can inherit.
     @ComponentFragment
     public abstract class AbstractSample extends AbstractComponentType {
     ...
     }
+
 
 **@ThirdParty**
 
@@ -27,15 +29,17 @@ Is used to group ThirdParty dependencies.
         @ThirdParty(name = "org.entimid.framework", url = "mvn:org.entimid/framework")
     })
 
+
 **@Library**
 
-Can be used to group logically component type and component fragment definition. A library has a name.
+Can be used to group logically component types and component fragments. A library has a name.
 
     @Library(name = "libname")
 
+
 **@RequiredPort**
 
-Specifies an output port of a component type or a component fragment.
+Specifies an output port of a component type or of a component fragment.
 A required port can be of type MESSAGE or SERVICE (default), optional or not (default).
 A SERVICE port can be specialized by an interface. 
 By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[API]] for more details.
@@ -47,7 +51,8 @@ TBC : filter, async
 
 **@requires**
 
-Is used to group the list of required ports of a component type or of a component fragment
+Is used to group the list of required ports of a component type or of a component fragment.
+
 
 **@ProvidedPort**
 
@@ -66,6 +71,7 @@ Is used to group the list of provided ports of a component type or of a componen
         @ProvidedPort(name = "p2", type = PortType.SERVICE, className =  <className>.class)
     })
 
+
 **@DictionaryType, @DictionaryAttribute**
 
 A dictionnary can be associated to each component type or component fragment. A dictionnaryType is a list of dictionnaryAtribute. Dictionnary is used to set configuration values on component instances.
@@ -77,9 +83,10 @@ A dictionnaryAttribute has a name, it can have default value (by default the str
         @DictionaryAttribute(name = "a2", defaultValue="xyz", optional=true)
     })
 
+
 ### Method annotations
 
-The Kevoree method annotations are of two kinds.  They allow to specify the mapping between the methods of a component type and either 
+The Kevoree method annotations allow to specify the mapping between the methods of a component type and either 
 
 * its life-cycle: start, stop, update,
 
@@ -88,7 +95,7 @@ The Kevoree method annotations are of two kinds.  They allow to specify the mapp
 #### LifeCycle Annotations
 **@Start**
 
-Indicates the component method that will be called at a end of a deployment phase, that is after a component instance has been installed, its ports have been bound, and its properties initialised. Start method is optional. @Start method is mandatory.
+@Start method is called when an instance is created. During the deployment phase, @start is called after port bindings, and dictionnary initialisation. @Start method is mandatory.
 
 @Start method is typically used to get attributes values from the instance dictionnary.
 
@@ -98,18 +105,20 @@ Indicates the component method that will be called at a end of a deployment phas
         ...
     } 
 
+
 **@Stop**
 
-During a deployment phase where an instance has to be removed, it is stopped by a call to its @Stop method. Then its bindings are removed. @Stop method is mandatory.
+@Stop method is called when an instance is removed. It is called before removing its bindings. @Stop method is mandatory.
 
     @Stop
     public void myStop() {
         ...
     } 
 
+
 **@Update**
 
-During a deployment phase where the attributes values of an instance are updated, @Update method is called. It is then typically used to read the upadated value of the dictionnary. @Update method is optionnal.
+@Update method is called during a deployment phase when the attributes values of an instance are updated. It is typically used to read the updated values of the compoennt dictionnary. @Update method is optionnal.
 
     @Update
     public void myUpdate() {
