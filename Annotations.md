@@ -27,11 +27,18 @@ Is used to group ThirdParty dependencies.
         @ThirdParty(name = "org.entimid.framework", url = "mvn:org.entimid/framework")
     })
 
+**@Library**
+
+Can be used to group logically component type and component fragment definition. A library has a name.
+
+    @Library(name = "libname")
+
 **@RequiredPort**
 
 Specifies an output port of a component type or a component fragment.
 A required port can be of type MESSAGE or SERVICE (default), optional or not (default).
-A SERVICE port can be specialized by an interface. If the port is not specialized by an interface it is invoked by process() method, otherwise it is invoked by the method of the interface. See [[Kevoree API]].
+A SERVICE port can be specialized by an interface. 
+By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[API]] for more details.
 
 TBC : filter, async
 
@@ -111,9 +118,6 @@ During a deployment phase where the attributes values of an instance are updated
     }
 
 #### Port annotation
-
-**@Ports**
-
 **@Port**
 
 Indicates the method that is called when a provided port is triggered. 
@@ -123,9 +127,20 @@ Indicates the method that is called when a provided port is triggered.
         ...
     }
 
-When the port is a service port associated to a class, the method of the class has to be specified.
+When the port is a service port associated to an interface, the method of the interface has to be specified.
 
     @Port(name = "p1", method = "m1")
     public void triggerp1m1(final Object msg) {
         ...
     }
+
+
+**@Ports**
+
+is used to group @port annotation, when a component method can be trigered by several port invocations,
+
+    @Ports({
+        @Port(name = "p1"),
+        @Port(name = "p2")
+    })
+    public void m(final Object o) { ... }
