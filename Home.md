@@ -7,3 +7,5 @@ Welcome to the kevoree wiki!
 [[Component model|Component model]]
 
 [[Annotations|Annotations]]
+
+[[API]]
