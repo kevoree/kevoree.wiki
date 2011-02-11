@@ -39,3 +39,9 @@ As shown in the examples above, MessagePort interface provide a method for sendi
 
 **public void process(Object o);**
 
+
+## AbstractChannelFragment
+
+Class that can be extended to provide new channel types.
+
+
