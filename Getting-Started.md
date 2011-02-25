@@ -22,14 +22,15 @@ mvn archetype:create \
 Add Kevoree repository to your pom.xml file
     <repositories>
         <repository>
-            <id>kevoree-github</id>
-            <url>http://dukeboard.github.com/kevoree/maven/</url>
+            <id>kevoree-libs-release-local</id>
+            <url>http://maven.kevoree.org/libs-release-local</url>
         </repository>
     </repositories>
+
     <pluginRepositories>
         <pluginRepository>
             <id>plugin.kevoree-github</id>
-            <url>http://dukeboard.github.com/kevoree/maven/</url>
+            <url>http://maven.kevoree.org/plugins-release-local</url>
         </pluginRepository>
     </pluginRepositories>
 
@@ -108,61 +109,32 @@ Create a java class with the following source code:
 **Step 3.** Install a server for Bundle provisionning
 
 Bundles will be provisioned on your Kevoree node using maven URIs. 
-Thus a repository needs to be available. 
-In this tutorial we use your PC, and your local maven repository (directory <user>/.m2/repository). 
-
-For that you need first to install a web server on your PC.
-
-For windows user, TinyWeb (http://www.ritlabs.com/en/products/tinyweb/) can be used.
-
-> <TinyWeb path>tiny  C:\Users\<user>\.m2\repository
-
-For linux or mac users …. TBC
-
-You also need to set the **kevoree.repositories** property in your maven environmment.
-
-For instance add in your .m2/settings.xml file:
-
-    <profiles>
-        <profile>
-            <id>use-kevoree</id>
-            <properties>
-                <kevoree.repositories>http://<you repository server address></kevoree.repositories>
-            </properties>
-        </profile>
-    </profiles>
-
-    <activeProfiles>
-        <activeProfile>use-kevoree</activeProfile>
-    </activeProfiles>
+By default bundles are provisionned from you local maven repository (http://127.0.0.1:8000/provisioning) then from others kevoree nodes.
 
 **Step 4.** Build your newly created package
     mvn clean install
 
 **Step 5.** Start a kevoree node on your workstation
 
-You can use the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeRuntime.jnlp]].
+You can use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntime.php]].
 
 It will start a Kevoree node with a console bound to the Felix shell.
 
 You can also download the latest standalone kevoree runtime jar file from
    
-    https://github.com/dukeboard/kevoree/tree/master/embedded-repo/org/kevoree/platform/org.kevoree.platform.osgi.standalone/2.2.1-SNAPSHOT?raw=true
+http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.platform.osgi.standalone/1.0.0-xxx
 
 and start it manually
-    java -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
-
-Note: to start a node with a specific name, for example "MyNode1" you should use this command
-    java -Dnode.name="MyNode1" -jar org.kevoree.platform.osgi.standalone-2.2.1-SNAPSHOT.jar
+    java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
 
 **Step 6.** Create a configuration with the graphical editor.
 
-Launch the configuration editor with the following JNLP link [[http://dukeboard.github.com/kevoree/releases/KevoreeEditor.jnlp]]
+Launch the configuration editor with the following JNLP link [[http://dist.kevoree.org/KevoreeEditor.php]]
 
-* Click on 'Add node' to create a node in your configuration, eventually change node name and IP address
-* Click on LoadLib to load the jar file containing your newly created component. Your component appears on the left of the editor
+* Select Model->Add node to create a node in your configuration, eventually change node name and IP address
+* Select Model->Merge Lib to load the jar file containing your newly created component. Your component appears on the left of the editor
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
-* click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node.
+* click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
 **Step 7.** Change your configuration and push it again on your node.
 
