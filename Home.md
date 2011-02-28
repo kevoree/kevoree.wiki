@@ -1,6 +1,6 @@
 Welcome to the kevoree wiki!
 
-[[Getting Started|Getting Started]]
+[[Getting Started on J2SE|Getting Started]]
 
 [[Tools Chain Overview|Tools Chain Overview]]
 
