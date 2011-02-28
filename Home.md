@@ -1,8 +1,12 @@
 Welcome to the kevoree wiki!
 
-[[Getting Started on J2SE|Getting Started]]
+The following pages will guide your first steps among the Kevoree tools and concepts.
 
-[[Tools Chain Overview|Tools Chain Overview]]
+[[Kevoree tools overview|Tools Chain Overview]] gives a first overview of the Kevoree tool chain.
+
+[[Getting Started on J2SE|Getting Started]] explains how to do a simple Hello World ! on a standard J2SE node.
+
+[[Getting Started on Android|Getting Started on Android]] explains how to do the same on an Android platform.
 
 [[Component model|Component model]]
 
