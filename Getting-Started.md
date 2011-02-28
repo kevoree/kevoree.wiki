@@ -1,8 +1,8 @@
-Getting Started with Kevoree
+Getting Started with Kevoree on a J2SE environment
 
    Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components. 
 
-Let's start with your first Kevoree application: Hello World!.
+Let's start with your first Kevoree application: Hello World!
 
 ## Quick start !
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
@@ -113,7 +113,7 @@ Create a java class with the following source code:
 
 You can use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntime.php]].
 
-It will start a Kevoree node with a console bound to the Felix shell.
+It will start a Kevoree node with a console bound to the Felix shell. Choose a node name.
 
 You can also download the latest standalone kevoree runtime jar file from
    
@@ -122,11 +122,11 @@ http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.pla
 and start it manually
     java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
 
-**Step 5.** Create a model/configuration with the graphical editor.
+**Step 5.** Create a model/configuration with the Kevoree graphical editor.
 
 Launch the configuration editor with the following JNLP link [[http://dist.kevoree.org/KevoreeEditor.php]]
 
-* Select Model->Add node to create a node in your configuration, eventually change node name and IP address
+* Select Model->Add node to create a node in your configuration, change the node name to the one chosen previously.
 * Select Model->Merge Lib to load the jar file containing your newly created component. Your component appears on the left of the editor
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
