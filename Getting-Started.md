@@ -106,15 +106,10 @@ Create a java class with the following source code:
     }
 </code></pre>
 
-**Step 3.** Install a server for Bundle provisionning
-
-Bundles will be provisioned on your Kevoree node using maven URIs. 
-By default bundles are provisionned from you local maven repository (http://127.0.0.1:8000/provisioning) then from others kevoree nodes.
-
-**Step 4.** Build your newly created package
+**Step 3.** Build your newly created package
     mvn clean install
 
-**Step 5.** Start a kevoree node on your workstation
+**Step 4.** Start a kevoree node on your workstation
 
 You can use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntime.php]].
 
@@ -127,7 +122,7 @@ http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.pla
 and start it manually
     java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
 
-**Step 6.** Create a configuration with the graphical editor.
+**Step 5.** Create a model/configuration with the graphical editor.
 
 Launch the configuration editor with the following JNLP link [[http://dist.kevoree.org/KevoreeEditor.php]]
 
@@ -136,7 +131,11 @@ Launch the configuration editor with the following JNLP link [[http://dist.kevor
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
-**Step 7.** Change your configuration and push it again on your node.
+Bundles/components are provisioned on your Kevoree node using maven URIs.
+By default bundles are provisionned first from you local maven repository (associated to your user name) then from the Kevoree repository, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
+
+
+**Step 6.** Change your configuration and push it again on your node.
 
 For example try to delete the component, create several components, etc...
 
