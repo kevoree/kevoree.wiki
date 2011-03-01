@@ -103,6 +103,10 @@ Create a java class with the following source code:
         public void stop() {
             System.out.println("Bye");
         }
+
+        @Update
+        public void update() {
+        }
     }
 </code></pre>
 
