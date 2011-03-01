@@ -2,7 +2,7 @@ An overview of the Kevoree tooling chain is represented on the below picture.
 
 Components code is enriched with java annotations that describe the Kerovee specificities of each component.
 
-Kerovee annotations are described in page [[Annotations|Annotations]].
+Kerovee annotations are described in [[Annotations|Annotations]].
 
 The Kerovee UI editor allows:
 
