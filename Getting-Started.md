@@ -39,12 +39,12 @@ Add dependencies and plugins to your pom.xml file
         <dependency>
             <groupId>org.kevoree</groupId>
             <artifactId>org.kevoree.framework</artifactId>
-            <version>2.2.1-SNAPSHOT</version>
+            <version>1.0.0-RC4</version>
         </dependency>
         <dependency>
             <groupId>org.kevoree.tools</groupId>
             <artifactId>org.kevoree.tools.annotation.api</artifactId>
-            <version>2.2.1-SNAPSHOT</version>
+            <version>1.0.0-RC4</version>
         </dependency>
     </dependencies>
 
