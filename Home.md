@@ -6,7 +6,7 @@ The following pages will guide your first steps among the Kevoree tools and conc
 
 [[Getting Started on J2SE|Getting Started]] explains how to do a simple Hello World ! on a standard J2SE node.
 
-[[Getting Started on Android|Getting Started on Android]] explains how to do the same on an Android platform.
+[[Getting Started on Android|Getting started on android]] explains how to do the same on an Android platform.
 
 [[Component model|Component model]]
 
