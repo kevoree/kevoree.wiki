@@ -37,7 +37,7 @@ Add Kevoree repository to your pom.xml file
 Add dependencies and plugins to your pom.xml file
 
 <properties>
-<kevoree.version><!-- insert kevoree version -></kevoree.version>
+<kevoree.version>1.0.0-RC4</kevoree.version>
 </properties>
     <dependencies>
         <dependency>
