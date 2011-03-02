@@ -118,7 +118,4 @@ Edit the ip address of each node:
 In the graphical editor, select the Android node, and click Push.
 Check the trace on the Android debug output
 
-    I/kevoree.osgi.service.logger(21784): Hello null
-    I/o*.k*.a*.d*.o*.Kevoree*(21784): Result : true
-    I/kevoree.osgi.service.logger(21784): Deploy time = 6489 ms
     I/o*.k*.c*.i*.KevoreeCor*(21784): Deploy result true
