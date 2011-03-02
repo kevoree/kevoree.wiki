@@ -8,6 +8,12 @@
 
 Add the following lines in the pom.xml, and build again with mvn install.
 
+    <properties>
+        <android.home>.... your Android SDK installation directory ...</android.home>
+        <android.tools.aapt>${android.home}/platform-tools/aapt</android.tools.aapt>
+        <android.tools.dx>${android.home}/platform-tools/dx.bat</android.tools.dx>
+    </properties>
+
     <build>
         <plugins>
         ...
