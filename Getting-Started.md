@@ -35,16 +35,20 @@ Add Kevoree repository to your pom.xml file
     </pluginRepositories>
 
 Add dependencies and plugins to your pom.xml file
+
+<properties>
+<kevoree.version><!-- insert kevoree version -></kevoree.version>
+</properties>
     <dependencies>
         <dependency>
             <groupId>org.kevoree</groupId>
             <artifactId>org.kevoree.framework</artifactId>
-            <version>1.0.0-RC4</version>
+            <version>${kevoree.version}</version>
         </dependency>
         <dependency>
             <groupId>org.kevoree.tools</groupId>
             <artifactId>org.kevoree.tools.annotation.api</artifactId>
-            <version>1.0.0-RC4</version>
+            <version>${kevoree.version}</version>
         </dependency>
     </dependencies>
 
