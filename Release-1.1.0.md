@@ -7,8 +7,6 @@
 <tr><td><font color=green><b>DONE</b></font></td><td>Terminated</td></tr>
 </table>
 
-<hr/>
-
 ##Kevoree :: Tools :: Annotation API
 <table>
 <tr><td><b>Version</b></td>  <td>1.1.0</td></tr>
@@ -26,8 +24,6 @@
 <tr><th>#Bug</th><th>State</th><th>Description</th></tr>
 <tr><td>-</td><td>-</td><td>-</td></tr>
 </table>
-
-<hr/>
 
 ##Kevoree :: Tools :: Annotation Processor
 
