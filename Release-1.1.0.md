@@ -1,4 +1,4 @@
-<H1>Release Plan</H1>
+<H1>Release 1.1.0</H1>
 
 <table>
 <tr><td><font color=red><b>NS</b></font></td><td>Not Started</td></tr>
