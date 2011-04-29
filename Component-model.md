@@ -12,7 +12,7 @@ All Kevoree annotations are described in the page [[Annotations|Annotations]].
 The examples shown below use these annotations.
 
 Example :
-
+```java
     @ComponentType
     public class CompExample extends AbstractComponentType{
         @Start
@@ -25,14 +25,14 @@ Example :
         ...
         }
     }
-
+```
 ### Component features
 
 #### Dictionary
 A component definition can contain parameters that are grouped in a dictionary. These parameters allows a first level of configuration. They can be optionally typed (really ?), they can be optional or mandatory, and they can be dynamically changed.
 
 Example :
-
+```java
     @DictionaryType({
         @DictionaryAttribute(name = "increment", defaultValue="1", optional=true)
     @DictionaryAttribute(name = "initialValue")
@@ -41,7 +41,7 @@ Example :
     public class Counter extends AbstractComponentType{
     ...
     }
-
+```
 #### Port
 By default, several types of port exist:
 
@@ -51,6 +51,7 @@ By default, several types of port exist:
 A component can have required ports (or input ports) and provided ports (or output ports).
 
 Example:
+```java
     @Requires({
         @RequiredPort(name = "on", type = PortType.MESSAGE),
         @RequiredPort(name = "uiService", type = PortType.SERVICE, className = HomeDrawingService.class)
@@ -59,7 +60,7 @@ Example:
         @ProvidedPort(name = "on", type = PortType.MESSAGE),
         @ProvidedPort(name = "uiService", className = HomeDrawingService.class)
     })
-
+```
 #### Concurrency model
 Each component port has its own concurrency context.
 
@@ -69,6 +70,7 @@ TBC NoneConcurrency port feature ??
 A component fragment is an abstract component type that can be used to build inheritance and composition relationship.
 
 Example:
+```java
     @DictionaryType({ @DictionaryAttribute(name = "name") })
     @ComponentFragment
     public abstract class abstractNamedComponent extends AbstractComponent {
@@ -77,7 +79,7 @@ Example:
     @ComponentType
     public class XY extends abstractNamedComponent { // will inherit from dictionnary and port definition of abstractNamedComponent 
     }
-
+```
 ## Channel type - channel instance
 With Kevoree port to port binding is forbidden. The Channel instances are the medium that allows to bind ports and thus that carry the binding semantics.
 
