@@ -89,7 +89,7 @@ Add dependencies and plugins to your pom.xml file
 **Step 2.** Create a component in your maven project
 
 Create a java class with the following source code:
-<pre><code>
+```java
     package your.package.name;
     import org.kevoree.annotation.*;
     import org.kevoree.framework.AbstractComponentType;
@@ -110,7 +110,7 @@ Create a java class with the following source code:
         public void update() {
         }
     }
-</code></pre>
+```
 
 **Step 3.** Build your newly created package
     mvn clean install
