@@ -20,6 +20,7 @@ mvn archetype:create \
 </code></pre>
 
 Add Kevoree repository to your pom.xml file
+
     <repositories>
         <repository>
             <id>kevoree-libs-release-local</id>
