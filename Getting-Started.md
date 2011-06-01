@@ -23,21 +23,22 @@ Add Kevoree repository to your pom.xml file
 
     <repositories>
         <repository>
-            <id>kevoree-libs-release-local</id>
-            <url>http://maven.kevoree.org/libs-release-local</url>
+            <id>kevoree-release</id>
+            <url>http://maven.kevoree.org/release</url>
         </repository>
     </repositories>
 
     <pluginRepositories>
         <pluginRepository>
-            <id>plugin.kevoree-github</id>
-            <url>http://maven.kevoree.org/plugins-release-local</url>
+            <id>kevoree-plugin-release</id>
+            <url>http://maven.kevoree.org/release</url>
         </pluginRepository>
     </pluginRepositories>
 
 Add dependencies and plugins to your pom.xml file
 
-    <properties><kevoree.version>1.0.0-RC4</kevoree.version></properties>
+    <properties>
+<kevoree.version>1.1.0-RC2</kevoree.version></properties>
     <dependencies>
         <dependency>
             <groupId>org.kevoree</groupId>
