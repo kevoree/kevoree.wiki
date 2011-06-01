@@ -38,7 +38,8 @@ Add Kevoree repository to your pom.xml file
 Add dependencies and plugins to your pom.xml file
 
     <properties>
-<kevoree.version>1.1.0-RC2</kevoree.version></properties>
+         <kevoree.version>1.1.0-RC2</kevoree.version>
+    </properties>
     <dependencies>
         <dependency>
             <groupId>org.kevoree</groupId>
@@ -128,7 +129,7 @@ It will start a Kevoree node with a console bound to the Felix shell. Choose a n
 
 You can also download the latest standalone kevoree runtime jar file from
    
-http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.platform.osgi.standalone/1.0.0-xxx
+http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.platform.osgi.standalone/<version>
 
 and start it manually
     java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
@@ -143,7 +144,7 @@ Launch the configuration editor with the following JNLP link [[http://dist.kevor
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
 Bundles/components are provisioned on your Kevoree node using maven URIs.
-By default bundles are provisionned first from you local maven repository (associated to your user name) then from the Kevoree repository, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
+By default bundles are provisionned first from you local maven repository (associated to your user name) then from the repositories that are specified in the pom.xml of the components, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
 
 
 **Step 6.** Change your configuration and push it again on your node.
