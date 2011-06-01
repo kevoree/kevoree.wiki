@@ -2,6 +2,7 @@
 **@ComponentType**
 
 Specifies a Kevoree component type.
+
     @ComponentType
     public abstract class Sample extends AbstractComponentType {
     ...
@@ -11,24 +12,11 @@ Specifies a Kevoree component type.
 **@ComponentFragment**
 
 Specifies an abstract component type, from which a Kevoree component type can inherit.
+
     @ComponentFragment
     public abstract class AbstractSample extends AbstractComponentType {
     ...
     }
-
-
-**@ThirdParty**
-
-Is used to specify bundle dependency at component level.
-
-**@ThirdParties**
-
-Is used to group ThirdParty dependencies.
-    @ThirdParties({
-        @ThirdParty(name="pax-logging", url="mvn:org.ops4j.pax.logging/pax-logging-api/1.5.3"),
-        @ThirdParty(name = "org.entimid.framework", url = "mvn:org.entimid/framework")
-    })
-
 
 **@Library**
 
@@ -44,8 +32,6 @@ A required port can be of type MESSAGE or SERVICE (default), optional or not (de
 A SERVICE port can be specialized by an interface. 
 By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[Programming notes]] for more details.
 
-<font color=RED>_filter, async not used ?_</font>
-
     @RequiredPort(name = "p1", type = PortType.MESSAGE)
     @RequiredPort(name = "p2", type = PortType.SERVICE, className = <interfaceName>.class, optional = true)
 
@@ -60,8 +46,6 @@ Specifies an input port of a component type or a component fragment.
 
 A provided port can be of type MESSAGE or SERVICE (default).
 
-<font color=RED>_filter, async not used ?_</font>
-
 **@Provides**
 
 Is used to group the list of provided ports of a component type or of a component fragment.
@@ -74,9 +58,9 @@ Is used to group the list of provided ports of a component type or of a componen
 
 **@DictionaryType, @DictionaryAttribute**
 
-A dictionnary can be associated to each component type or component fragment. A dictionnaryType is a list of dictionnaryAtribute. Dictionnary is used to set configuration values on component instances.
+A dictionary can be associated to each component type or component fragment. A dictionaryType is a list of dictionaryAtributes. Dictionary is used to set configuration values on component instances.
 
-A dictionnaryAttribute has a name, it can have default value (by default the string "default") and can be optional (by default not)
+A dictionaryAttribute has a name, it can have default value and can be optional (by default not)
 
     @DictionaryType({
         @DictionaryAttribute(name = "a1"),
@@ -86,11 +70,11 @@ A dictionnaryAttribute has a name, it can have default value (by default the str
 
 ### Method annotations
 
-The Kevoree method annotations allow to specify the mapping between the methods of a component type and either 
+The Kevoree method annotations allow to specify the mapping between the methods of a component type and 
 
 * its life-cycle: start, stop, update,
 
-* or its provided ports.
+* its provided ports.
 
 #### LifeCycle Annotations
 **@Start**
@@ -118,7 +102,7 @@ The Kevoree method annotations allow to specify the mapping between the methods 
 
 **@Update**
 
-@Update method is called during a deployment phase when the attributes values of an instance are updated. It is typically used to read the updated values of the compoennt dictionnary. @Update method is optionnal.
+@Update method is called during a deployment phase when the attributes values of an instance are updated. It is typically used to read the updated values of the component dictionary. @Update method is optionnal.
 
     @Update
     public void myUpdate() {
