@@ -31,7 +31,7 @@ To know if a port is bound or not.
        }
     }
 
-# MessagePort
+## MessagePort
 
 As shown in the examples above, MessagePort interface provide a method for sending message : 
 
