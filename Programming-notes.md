@@ -31,8 +31,6 @@ To know if a port is bound or not.
        }
     }
 
-<font color=RED>_Do we need to describe other methods setDictionary, set(get)HostedPorts, setNeededPorts ?_</font>
-
 # MessagePort
 
 As shown in the examples above, MessagePort interface provide a method for sending message : 
@@ -45,3 +43,30 @@ As shown in the examples above, MessagePort interface provide a method for sendi
 Class that can be extended to provide new channel types.
 
 
+## Model Reconfigure
+
+How to reconfigure dynamically a node from a model saved in a file ?
+
+```java
+        //Get a model handler reference
+        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
+        ServiceReference sr = bundleContext.getServiceReference(KevoreeModelHandlerService.class.getName());
+        modelHandler = (KevoreeModelHandlerService) bundleContext.getService(sr);
+
+        //Register a listener to catch the end of the first model deploy
+        myModelListener = new MyModelListener();
+        modelHandler.registerModelListener(myModelListener);
+
+        ...
+
+        //Create the model listener
+        public class DemoModelListener implements ModelListener {
+        @Override
+        public void modelUpdated() {
+            // unregister the listener to be sure it will be triggered only once
+            modelHandler.unregisterModelListener(this);
+            modelHandler.updateModel(KevoreeXmiHelper.load(modelFileName));
+        }
+    }
+
+```
