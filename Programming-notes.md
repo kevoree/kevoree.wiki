@@ -70,7 +70,7 @@ How to listen to a model reconfiguration ?
         modelHandler = (KevoreeModelHandlerService) bundleContext.getService(sr);
 
         //Register a listener to catch the end of the first model deploy
-        myModelListener = new MyModelListener();
+        MyModelListener myModelListener = new MyModelListener();
         modelHandler.registerModelListener(myModelListener);
 
         ...
