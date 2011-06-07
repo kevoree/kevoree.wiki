@@ -12,6 +12,11 @@ The command tblock surounds  other script commands
 
     addNode <name> : <nodeType>
 
+Node creation with a specific network address
+
+    addNode <node name> : <nodeType>
+    network <node name> {"KEVOREE.remote.node.ip"="192.168.1.105"} 
+
 ### Node removal
      removeNode <node name> 
 
