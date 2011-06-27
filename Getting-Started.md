@@ -129,7 +129,10 @@ Create a java class with the following source code:
 ```
 
 **Step 3.** Build your newly created package
-    mvn clean install
+
+    mvn clean install 
+
+This command is needed to build your package but also to add it on your local maven repository.
 
 **Step 4.** Start a kevoree node on your workstation
 
