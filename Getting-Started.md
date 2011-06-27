@@ -13,7 +13,7 @@ Here is a quick solution to deploy a first 'Hello World' component on a standalo
 
 **Step 1.** Create maven project (command line or with your favorite IDE)
 <pre><code>
-mvn archetype:create \
+mvn archetype:generate \
   -DarchetypeGroupId=org.apache.maven.archetypes \
   -DgroupId=com.mycompany \
   -DartifactId=com.mycompany.kevoreelibraryName
@@ -92,6 +92,15 @@ Add dependencies and plugins to your pom.xml file
             </plugin>
         </plugins>
     </build>
+
+Finally, you need to replace 
+
+    <package>jar</package> 
+
+by 
+
+    <package>bundle</package>
+
 
 **Step 2.** Create a component in your maven project
 
