@@ -9,6 +9,8 @@ Here is a quick solution to deploy a first 'Hello World' component on a standalo
 
 ** Requirement: **
 
+  *  Jave Development Kit (<http://www.oracle.com/technetwork/java/javase/downloads/index.html>)
+
   *  Apache Maven (version >= 2.2.1, installation <http://maven.apache.org/> )
 
 **Step 1.** Create maven project (command line or with your favorite IDE)
