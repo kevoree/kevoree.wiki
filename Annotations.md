@@ -35,9 +35,22 @@ By default, a port is invoked by the process() method, if an interface has been 
     @RequiredPort(name = "p1", type = PortType.MESSAGE)
     @RequiredPort(name = "p2", type = PortType.SERVICE, className = <interfaceName>.class, optional = true)
 
+**needCheckDependency option on required port**
+
+**needCheckDependency** option is a boolean attribute of a required port. If a port is defined with this attribute set to true, it means that start and stop of instances will be planified according to this port dependency. If the attribute needCheckDependency of a port is set to false, it means that this port will not be considered during start and stop planification.The default value of this attribute is false.
+
+As a consequence, if a required port is used during start or stop method of a component type, then it is strongly recommended to set its needCheckDependency attribute to true.
+
+    @RequiredPort(name = "uiService", type = PortType.SERVICE, className = HomeDrawingService.class, needCheckDependency = true)
+
 **@requires**
 
 Is used to group the list of required ports of a component type or of a component fragment.
+
+    @Requires ({
+        @RequiredPort(name = "p1", type = PortType.MESSAGE),
+        @RequiredPort(name = "p2", type = PortType.MESSAGE)
+    })
 
 
 **@ProvidedPort**
