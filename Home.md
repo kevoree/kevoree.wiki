@@ -8,6 +8,8 @@ The following pages will guide your first steps among the Kevoree tools and conc
 
 [[Getting Started on Android|Getting started on android]] explains how to do the same on an Android platform.
 
+[[Getting Started on Arduino|Getting started on arduino]] explains how to do the same on an Arduino platform.
+
 [[Component model|Component model]]
 
 [[Annotations|Annotations]]
