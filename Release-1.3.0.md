@@ -8,7 +8,7 @@
 <tr><td>Composition</td><td><font color=red><b>NS</b></font></td><td>Implement some composition mechanism (@Slots)</td></tr>
 <tr><td>Callback on service ports</td><td><font color=red><b>NS</b></font></td><td>Add the possibility to specify a callback method on service ports.</td></tr>
 <tr><td>Dynamic adaptation primitives</td><td><font color=blue><b>IP</b></font></td><td>Make it possible to dynamically change or complete the adaptation primitives of a node.</td></tr>
-<tr><td>NodeTypes for CloudComputing</td><td><font color=red><b>NS</b></font></td><td>New NodeType to be used in cloud infrastructure.</td></tr>
+<tr><td>NodeTypes for CloudComputing</td><td><font color=blue><b>IP</b></font></td><td>New NodeType to be used in cloud infrastructure.</td></tr>
 </table>
 
 ### Bugs
