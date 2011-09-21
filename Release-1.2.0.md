@@ -4,7 +4,9 @@
 ### Features
 <table>
 <tr><th>Feature</th><th>State</th><th>Description</th></tr>
-<tr><td>@Slot</td><td><font color=orange><b>VAL</b></font></td><td>Add @Slot annotation in annotation API</td></tr>
+<tr><td>NodeType extentions</td><td><font color=orange><b>VAL</b></font></td><td>Make it possible to extend node types.</td></tr>
+<tr><td>ModelCheckers</td><td><font color=orange><b>VAL</b></font></td><td>Checks have to be performed to validate the consistency of the model.</td></tr>
+
 </table>
 
 ### Bugs
