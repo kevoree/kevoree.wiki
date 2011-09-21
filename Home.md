@@ -14,6 +14,8 @@ The following pages will guide your first steps among the Kevoree tools and conc
 
 [[Annotations|Annotations]]
 
+[[Releases|Plan of Releases]]
+
 [[Programming notes|Programming notes]]
 
 [[Kev script|Kev script]]
