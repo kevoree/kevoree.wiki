@@ -1,4 +1,4 @@
-<H1>Release 1.2.0</H1>
+<H1>Release 1.2.0-RC3</H1>
 [back](Releases)&nbsp;&nbsp;&nbsp;&nbsp; <font color=red><b>NS</b></font>: Not Started &nbsp;&nbsp; <font color=blue><b>IP</b></font>: In Progress &nbsp;&nbsp; <font color=orange><b>VAL</b></font>: Validating &nbsp;&nbsp; <font color=green><b>DONE</b></font>: Terminated
 
 ### Features
