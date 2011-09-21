@@ -14,7 +14,7 @@ The following pages will guide your first steps among the Kevoree tools and conc
 
 [[Annotations|Annotations]]
 
-[[Releases|Plan of Releases]]
+[Plan of Releases](Releases)
 
 [[Programming notes|Programming notes]]
 
