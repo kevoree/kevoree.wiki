@@ -1,0 +1,1 @@
+This page presents the plan of release of Kevoree
