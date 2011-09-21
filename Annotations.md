@@ -1,7 +1,7 @@
 ### Class Annotations
 **@ComponentType**
 
-Specifies a Kevoree component type.
+Specifies that the annotated Class is a Kevoree ComponentType. ComponentTypes can inherit ports and behavior from ComponentFragments it extends. A ComponentType can also extend another ComponentType.
 
     @ComponentType
     public abstract class Sample extends AbstractComponentType {
@@ -11,7 +11,7 @@ Specifies a Kevoree component type.
 
 **@ComponentFragment**
 
-Specifies an abstract component type, from which a Kevoree component type can inherit.
+The annotated Class is considered as a partial definition of a ComponentType. ComponentFragments can be used to define ports and bahavior common to a family of components. A ComponentFragment cannot be instantiated. It can be extended, by either another ComponentFragment or a instantiable ComponentType.
 
     @ComponentFragment
     public abstract class AbstractSample extends AbstractComponentType {
@@ -20,7 +20,7 @@ Specifies an abstract component type, from which a Kevoree component type can in
 
 **@Library**
 
-Can be used to group logically component types and component fragments. A library has a name.
+The Library annotation is used to specify in which logical set of components the ComponentType must be stored. The annotation has a unique attribute 'name' used to specify the library name.
 
     @Library(name = "libname")
 
@@ -29,7 +29,7 @@ Can be used to group logically component types and component fragments. A librar
 
 Specifies an output port of a component type or of a component fragment.
 A required port can be of type MESSAGE or SERVICE (default), optional or not (default).
-A SERVICE port can be specialized by an interface. 
+A SERVICE port have to be specialized by an interface. 
 By default, a port is invoked by the process() method, if an interface has been specified it is invoked by the methods of the interface. See [[Programming notes]] for more details.
 
     @RequiredPort(name = "p1", type = PortType.MESSAGE)
