@@ -40,7 +40,7 @@ Add Kevoree repository to your pom.xml file
 Add dependencies and plugins to your pom.xml file
 
     <properties>
-         <kevoree.version>1.1.0-RC2</kevoree.version>
+         <kevoree.version>1.2.0</kevoree.version>
     </properties>
     <dependencies>
         <dependency>
@@ -78,7 +78,7 @@ Add dependencies and plugins to your pom.xml file
             <plugin>
                 <groupId>org.apache.felix</groupId>
                 <artifactId>maven-bundle-plugin</artifactId>
-                <version>2.1.0</version>
+                <version>2.3.5</version>
                 <extensions>true</extensions>
             </plugin>
             <!-- Java compiler plugin -->
