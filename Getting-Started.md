@@ -1,168 +1,289 @@
 Getting Started with Kevoree on a J2SE environment
 
-   Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components. 
+Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components. 
 
 Let's start with your first Kevoree application: Hello World!
 
 ## Quick start !
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
 
-** Requirement: **
+**Prerequisites**
 
-  *  Jave Development Kit (<http://www.oracle.com/technetwork/java/javase/downloads/index.html>)
+<table border="1">
+<tbody>
+<tr>
+<th align="center"><strong>Name</strong></span></th>
+<th align="center"><strong>Where</strong></span></th>
+</tr>
+<tr><td >Java (version 1.6.x) </td><td ><a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">http://www.oracle.com/technetwork/java/javase/downloads/index.html</a></td></tr>
+<tr><td > Apache Maven (version >= 2.2.1) </td><td ><a href="http://maven.apache.org/download.html">http://maven.apache.org/download.html</a></td></tr>
+<tr><td > Scala (version  2.9.1) </td><td ><a href="http://www.scala-lang.org/downloads">http://www.scala-lang.org/downloads</a></td></tr>
+<tr><td >Runtime JavaSE </td><td ><a href="http://maven2.kevoree.org/snapshots/org/kevoree/platform/org.kevoree.platform.osgi.standalone.gui/1.3.0-SNAPSHOT/org.kevoree.platform.osgi.standalone.gui-1.3.0-20110930.142051-21.jar">org.kevoree.platform.osgi.standalone.gui-1.3.0-20110930.142051-21.jar</a></td></tr>
+<tr><td >Kevoree Editor </td><td ><a href="http://maven.kevoree.org/release/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/1.2.0/org.kevoree.tools.ui.editor.standalone-1.2.0.jar">org.kevoree.tools.ui.editor.standalone-1.2.0.jar</a></td></tr>
 
-  *  Apache Maven (version >= 2.2.1, installation <http://maven.apache.org/> )
+</tbody>
+</table>
+
+To check that you have installed the items correctly, you can run a "-version" command on each of these:
+<pre><code>
+java -version
+java version "1.6.0_22"
+OpenJDK Runtime Environment (IcedTea6 1.10.2) (6b22-1.10.2-0ubuntu1~11.04.1)
+OpenJDK 64-Bit Server VM (build 20.0-b11, mixed mode)
+</code></pre>
+<pre><code>
+mvn -version
+Apache Maven 2.2.1 (rdebian-4)
+Java version: 1.6.0_22
+Java home: /usr/lib/jvm/java-6-openjdk/jre
+Default locale: fr_FR, platform encoding: UTF-8
+OS name: "linux" version: "2.6.38-11-generic" arch: "amd64" Family: "unix"
+</code></pre>
 
 **Step 1.** Create maven project (command line or with your favorite IDE)
 <pre><code>
 mvn archetype:generate \
   -DarchetypeGroupId=org.apache.maven.archetypes \
-  -DgroupId=com.mycompany \
-  -DartifactId=com.mycompany.kevoreelibraryName
+  -DgroupId=org.kevoree.samples \
+  -DartifactId=org.kevoree.samples.libJ2SE
 </code></pre>
 
-Add Kevoree repository to your pom.xml file
 
-    <repositories>
-        <repository>
-            <id>kevoree-release</id>
-            <url>http://maven.kevoree.org/release</url>
-        </repository>
-    </repositories>
+**Step 2.** Replace your pom.xml file by the following rows   
+ 
+	<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	  <modelVersion>4.0.0</modelVersion>
 
-    <pluginRepositories>
-        <pluginRepository>
-            <id>kevoree-plugin-release</id>
-            <url>http://maven.kevoree.org/release</url>
-        </pluginRepository>
-    </pluginRepositories>
+	  <groupId>org.kevoree.samples</groupId>
+	  <artifactId>org.kevoree.samples.libJ2SE</artifactId>
+	  <version>1.0.0-SNAPSHOT</version>
+	  <packaging>bundle</packaging>
 
-Add dependencies and plugins to your pom.xml file
+		 <repositories>
+		<repository>
+		    <id>scala-tools.org</id>
+		    <name>Scala-tools Maven2 Repository</name>
+		    <url>http://scala-tools.org/repo-releases</url>
+		</repository>
+		<repository>
+		    <id>kevoree-release</id>
+		    <url>http://maven.kevoree.org/release</url>
+		</repository>
+		<repository>
+		    <id>kevoree-snapshots</id>
+		    <url>http://maven.kevoree.org/snapshots</url>
+		</repository>
+	    </repositories>
 
-    <properties>
-         <kevoree.version>1.2.0</kevoree.version>
-    </properties>
-    <dependencies>
-        <dependency>
-            <groupId>org.kevoree</groupId>
-            <artifactId>org.kevoree.framework</artifactId>
-            <version>${kevoree.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.kevoree.tools</groupId>
-            <artifactId>org.kevoree.tools.annotation.api</artifactId>
-            <version>${kevoree.version}</version>
-        </dependency>
-    </dependencies>
+	    <pluginRepositories>
+		<pluginRepository>
+		    <id>plugin.scala-tools.org</id>
+		    <name>Plugin Scala-tools Maven2 Repository</name>
+		    <url>http://scala-tools.org/repo-releases</url>
+		</pluginRepository>
+		<pluginRepository>
+		    <id>plugin.kevoree-github</id>
+		    <url>http://maven.kevoree.org/release</url>
+		</pluginRepository>
+		<pluginRepository>
+		    <id>plugin.kevoree-snapshots</id>
+		    <url>http://maven.kevoree.org/snapshots</url>
+		</pluginRepository>
+	    </pluginRepositories>
 
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.kevoree.tools</groupId>
-                <artifactId>org.kevoree.tools.annotation.mavenplugin</artifactId>
-                <version>${kevoree.version}</version>
-                <extensions>true</extensions>
-                <configuration>
-                    <nodeTypeNames>JavaSENode</nodeTypeNames>
-                </configuration>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>generate</goal>
-                            <goal>compile</goal>
-                        </goals>
-                    </execution>
-                </executions>
-            </plugin>
-             <!-- Felix BnD plugin : allow Bundle packaging : generate OSGi JAR -->
-            <plugin>
-                <groupId>org.apache.felix</groupId>
-                <artifactId>maven-bundle-plugin</artifactId>
-                <version>2.3.5</version>
-                <extensions>true</extensions>
-            </plugin>
-            <!-- Java compiler plugin -->
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>2.3.2</version>
-                <configuration>
-                    <source>1.6</source>
-                    <target>1.6</target>
-                    <encoding>${project.build.sourceEncoding}</encoding>
-                </configuration>
-            </plugin>
-        </plugins>
-    </build>
+	  <name>org.kevoree.samples.libJ2SE</name>
+	  <url>http://maven.apache.org</url>
 
-Finally, you need to replace 
+	<properties>
+	     <kevoree.version>1.3.0-SNAPSHOT</kevoree.version>
+	    </properties>
+	   <dependencies>
+	    <dependency>
+		<groupId>org.kevoree</groupId>
+		<artifactId>org.kevoree.framework</artifactId>
+		<version>${kevoree.version}</version>
+	    </dependency>
+	    <dependency>
+		<groupId>org.kevoree.tools</groupId>
+		<artifactId>org.kevoree.tools.annotation.api</artifactId>
+		<version>${kevoree.version}</version>
+	    </dependency>
+	</dependencies>
 
-    <package>jar</package> 
+	<build>
+	    <plugins>
+		<plugin>
+		    <groupId>org.kevoree.tools</groupId>
+		    <artifactId>org.kevoree.tools.annotation.mavenplugin</artifactId>
+		    <version>${kevoree.version}</version>
+		    <extensions>true</extensions>
+		    <configuration>
+		        <nodeTypeNames>JavaSENode</nodeTypeNames>
+		    </configuration>
+		    <executions>
+		        <execution>
+		            <goals>
+		                <goal>generate</goal>
+		                <goal>compile</goal>
+		            </goals>
+		        </execution>
+		    </executions>
+		</plugin>
+		 <!-- Felix BnD plugin : allow Bundle packaging : generate OSGi JAR -->
+		<plugin>
+		    <groupId>org.apache.felix</groupId>
+		    <artifactId>maven-bundle-plugin</artifactId>
+		    <version>2.3.5</version>
+		    <extensions>true</extensions>
+		</plugin>
+		<!-- Java compiler plugin -->
+		<plugin>
+		    <groupId>org.apache.maven.plugins</groupId>
+		    <artifactId>maven-compiler-plugin</artifactId>
+		    <version>2.3.2</version>
+		    <configuration>
+		        <source>1.6</source>
+		        <target>1.6</target>
+		        <encoding>${project.build.sourceEncoding}</encoding>
+		    </configuration>
+		</plugin>
+	    </plugins>
+	</build>
 
-by 
-
-    <package>bundle</package>
+	</project>
 
 
-**Step 2.** Create a component in your maven project
+**Step 3.** Create ComponentA.java in your maven project
 
 Create a java class with the following source code:
 ```java
-    package your.package.name;
-    import org.kevoree.annotation.*;
-    import org.kevoree.framework.AbstractComponentType;
-    @DictionaryType({@DictionaryAttribute(name="name",defaultValue="World",optional=true)})
-    @ComponentType
-    public class ComponentA extends AbstractComponentType  {
-        @Start
-        public void start() {
-            System.out.println("Hello " + getDictionary().get("name"));
-        }
-    
-        @Stop
-        public void stop() {
-            System.out.println("Bye");
-        }
+	package org.kevoree.samples;
 
-        @Update
-        public void update() {
-        }
-    }
+	import org.kevoree.annotation.*;
+	import org.kevoree.framework.AbstractComponentType;
+	import org.kevoree.framework.MessagePort;
+
+	@DictionaryType({@DictionaryAttribute(name="name",defaultValue="Kevoree",optional=true)})
+	@ComponentType
+	  @Requires({
+	      @RequiredPort(name = "out", type = PortType.MESSAGE,optional = true)
+
+	  })
+	@Library(name="sample")
+	public class ComponentA extends AbstractComponentType implements  Runnable{
+
+
+	    Thread t=null;
+	    @Start
+	    public void start() {
+		System.out.println("Hello " + getDictionary().get("name"));
+		t =new Thread(this);
+		t.start();
+	    }
+	  
+	    @Stop
+	    public void stop() {
+		System.out.println("Bye");
+		t.stop();
+	    }
+
+	    @Update
+	    public void update() {
+		 System.out.println("Hello " + getDictionary().get("name"));
+	    }
+
+	    @Override
+	    public void run() {
+		MessagePort port =   (MessagePort)     this.getPortByName("out");
+		while(true)
+		 {
+		    port.process("Kevoree");
+		     try {
+		         Thread.sleep(1000);
+		     } catch (InterruptedException e) {
+		         e.printStackTrace();  
+		     }
+		 }
+	    }
+	}
+
 ```
 
-**Step 3.** Build your newly created package
+**Step 4.** Remove AppTest.javain your maven project
+
+Here's the resulting tree of the created project :
+
+	└── org.kevoree.samples.libJ2SE
+	    ├── pom.xml
+	    └── src
+		├── main
+		│   └── java
+		│       └── org
+		│           └── kevoree
+		│               ├── App.java
+		│               └── ComponentA.java
+		└── test
+		    └── java
+		        └── org
+		            └── kevoree
+		                
+**Step 5.** Build your newly created package
 
     mvn clean install 
 
 This command is needed to build your package but also to add it on your local maven repository.
 
-**Step 4.** Start a kevoree node on your workstation
+NOTE: the directory org.kevoree.samples.libJ2SE/target have to contain the file "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar"
 
-You can use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntime.php]].
+**Step 6.** Start a kevoree node on your workstation
 
-It will start a Kevoree node with a console bound to the Felix shell. Choose a node name.
+* Execute the latest standalone kevoree runtime "org.kevoree.platform.osgi.standalone-xxx.jar"
+It will start a Kevoree node with a console bound to the Felix shell. 
 
-You can also download the latest standalone kevoree runtime jar file from
-   
-http://maven.kevoree.org/libs-release-local/org/kevoree/platform/org.kevoree.platform.osgi.standalone/<version>
+* You can also use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntimeSnapshot.php]].   
 
-and start it manually
+* or start it manually
     java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
 
-**Step 5.** Create a model/configuration with the Kevoree graphical editor.
+NOTE: Security Warning : Allow the application to create a desktop launcher.
 
-Launch the configuration editor with the following JNLP link [[http://dist.kevoree.org/KevoreeEditor.php]]
+* Edit the node name, keep-it in your mind, it is used as the ID with Kevoree graphical editor to push the model.
+* Select the node type : RestNode 
+* Click-on the button ok 
 
-* Select Model->Add node to create a node in your configuration, change the node name to the one chosen previously.
-* Select Model->Merge Lib to load the jar file containing your newly created component. Your component appears on the left of the editor
+The following screenshots replay the steps 
+
+![kevoree runtime](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime.png?raw=true)
+
+![kevoree running node](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime_running.png?raw=true)
+
+**Step 7.** Create a model/configuration with the Kevoree graphical editor.
+
+* Execute the lastest kevoree configuration editor "org.kevoree.tools.ui.editor.standalone-xxx.jar"
+
+* You can also use the following JNLP link  [[http://dist.kevoree.org/KevoreeEditorSnapshot.php]]
+
+NOTE: Security Warning : Allow the application to create a desktop launcher.
+
+* Select Model->Merge Lib to load the jar file containing your newly created component "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar". Your component appears on the left of the editor
+
+* Select Model->Merge Base Stable Lib 
+
+![merge lib](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/merge_lib.png?raw=true)
+
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
+
+![drag drop](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/drag_drop.png?raw=true)
+
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
+![push](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/push.png?raw=true)
 Bundles/components are provisioned on your Kevoree node using maven URIs.
 By default bundles are provisionned first from you local maven repository (associated to your user name) then from the repositories that are specified in the pom.xml of the components, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
 
 
-**Step 6.** Change your configuration and push it again on your node.
+**Step 8.** Change your configuration and push it again on your node.
 
 For example try to delete the component, create several components, etc...
 
