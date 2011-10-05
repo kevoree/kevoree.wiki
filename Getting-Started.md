@@ -7,7 +7,7 @@ Let's start with your first Kevoree application: Hello World!
 ## Quick start !
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
 
-**Prerequisites**
+**Prerequisites third party **
 
 <table border="1">
 <tbody>
@@ -163,28 +163,20 @@ Create a java class with the following source code:
 	import org.kevoree.framework.AbstractComponentType;
 	import org.kevoree.framework.MessagePort;
 
-	@DictionaryType({@DictionaryAttribute(name="name",defaultValue="Kevoree",optional=true)})
-	@ComponentType
-	  @Requires({
-	      @RequiredPort(name = "out", type = PortType.MESSAGE,optional = true)
-
-	  })
+	@DictionaryType({@DictionaryAttribute(name="name",defaultValue="World",optional=true)})
 	@Library(name="sample")
 	public class ComponentA extends AbstractComponentType implements  Runnable{
 
 
-	    Thread t=null;
 	    @Start
 	    public void start() {
 		System.out.println("Hello " + getDictionary().get("name"));
-		t =new Thread(this);
-		t.start();
+
 	    }
 	  
 	    @Stop
 	    public void stop() {
 		System.out.println("Bye");
-		t.stop();
 	    }
 
 	    @Update
@@ -194,22 +186,14 @@ Create a java class with the following source code:
 
 	    @Override
 	    public void run() {
-		MessagePort port =   (MessagePort)     this.getPortByName("out");
-		while(true)
-		 {
-		    port.process("Kevoree");
-		     try {
-		         Thread.sleep(1000);
-		     } catch (InterruptedException e) {
-		         e.printStackTrace();  
-		     }
-		 }
+
+
 	    }
 	}
 
 ```
 
-**Step 4.** Remove AppTest.javain your maven project
+**Step 4.** Remove AppTest.java in your maven project
 
 Here's the resulting tree of the created project :
 
@@ -217,11 +201,11 @@ Here's the resulting tree of the created project :
 	    ├── pom.xml
 	    └── src
 		├── main
-		│   └── java
-		│       └── org
-		│           └── kevoree
-		│               ├── App.java
-		│               └── ComponentA.java
+		│   └── java
+		│       └── org
+		│           └── kevoree
+		│               ├── App.java
+		│               └── ComponentA.java
 		└── test
 		    └── java
 		        └── org
@@ -285,4 +269,61 @@ By default bundles are provisionned first from you local maven repository (assoc
 **Step 8.** Change your configuration and push it again on your node.
 
 For example try to delete the component, create several components, etc...
+
+**Step 9.** Next Steps, Create ComponentB.java in your maven project
+
+Create a java class with the following source code:
+```java
+	package org.kevoree.samples;
+
+	import org.kevoree.annotation.*;
+	import org.kevoree.framework.AbstractComponentType;
+	import org.kevoree.framework.MessagePort;
+
+	@DictionaryType({@DictionaryAttribute(name="name",defaultValue="Kevoree",optional=true)})
+	@ComponentType
+	  @Requires({
+	      @RequiredPort(name = "out", type = PortType.MESSAGE,optional = true)
+
+	  })
+	@Library(name="sample")
+	public class ComponentB extends AbstractComponentType implements  Runnable{
+
+
+	    Thread t=null;
+	    @Start
+	    public void start() {
+		System.out.println("Hello " + getDictionary().get("name"));
+		t =new Thread(this);
+		t.start();
+	    }
+	  
+	    @Stop
+	    public void stop() {
+		System.out.println("Bye");
+		t.stop();
+	    }
+
+	    @Update
+	    public void update() {
+		 System.out.println("Hello " + getDictionary().get("name"));
+	    }
+
+	    @Override
+	    public void run() {
+		MessagePort port =   (MessagePort)     this.getPortByName("out");
+		while(true)
+		 {
+		    port.process("Kevoree");
+		     try {
+		         Thread.sleep(1000);
+		     } catch (InterruptedException e) {
+		         e.printStackTrace();  
+		     }
+		 }
+	    }
+	}
+
+```
+
 
