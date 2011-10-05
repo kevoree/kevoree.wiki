@@ -17,7 +17,6 @@ Here is a quick solution to deploy a first 'Hello World' component on a standalo
 </tr>
 <tr><td >Java (version 1.6.x) </td><td ><a href="http://www.oracle.com/technetwork/java/javase/downloads/index.html">http://www.oracle.com/technetwork/java/javase/downloads/index.html</a></td></tr>
 <tr><td > Apache Maven (version >= 2.2.1) </td><td ><a href="http://maven.apache.org/download.html">http://maven.apache.org/download.html</a></td></tr>
-<tr><td > Scala (version  2.9.1) </td><td ><a href="http://www.scala-lang.org/downloads">http://www.scala-lang.org/downloads</a></td></tr>
 <tr><td >Runtime JavaSE </td><td ><a href="http://maven2.kevoree.org/snapshots/org/kevoree/platform/org.kevoree.platform.osgi.standalone.gui/1.3.0-SNAPSHOT/org.kevoree.platform.osgi.standalone.gui-1.3.0-20110930.142051-21.jar">org.kevoree.platform.osgi.standalone.gui-1.3.0-20110930.142051-21.jar</a></td></tr>
 <tr><td >Kevoree Editor </td><td ><a href="http://maven.kevoree.org/release/org/kevoree/tools/org.kevoree.tools.ui.editor.standalone/1.2.0/org.kevoree.tools.ui.editor.standalone-1.2.0.jar">org.kevoree.tools.ui.editor.standalone-1.2.0.jar</a></td></tr>
 
