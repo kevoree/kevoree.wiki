@@ -7,6 +7,10 @@ Let's start with your first Kevoree application: Hello World!
 ## Quick start !
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
 
+Watch this on Vimeo!
+You can watch us on Vimeo doing the getting started :
+[http://vimeo.com/30186973](http://vimeo.com/30186973)
+
 **Prerequisites third party **
 
 <table border="1">
