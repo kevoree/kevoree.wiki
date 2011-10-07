@@ -221,12 +221,10 @@ NOTE: the directory org.kevoree.samples.libJ2SE/target have to contain the file 
 
 **Step 6.** Start a kevoree node on your workstation
 
-* Execute the latest standalone kevoree runtime "org.kevoree.platform.osgi.standalone-xxx.jar"
-It will start a Kevoree node with a console bound to the Felix shell. 
+*Execute the latest standalone kevoree runtime use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntimeSnapshot.php]].   
 
-* You can also use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntimeSnapshot.php]].   
+* You can also start a Kevoree node with a console
 
-* or start it manually
     java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
 
 NOTE: Security Warning : Allow the application to create a desktop launcher.
@@ -243,9 +241,11 @@ The following screenshots replay the steps
 
 **Step 7.** Create a model/configuration with the Kevoree graphical editor.
 
-* Execute the lastest kevoree configuration editor "org.kevoree.tools.ui.editor.standalone-xxx.jar"
+* Execute the lastest kevoree configuration editor use the following JNLP link  [[http://dist.kevoree.org/KevoreeEditorSnapshot.php]]
 
-* You can also use the following JNLP link  [[http://dist.kevoree.org/KevoreeEditorSnapshot.php]]
+* You can also start a Kevoree editor with a console
+
+    java -Dnode.name="xyz" -jar org.kevoree.tools.ui.editor.standalone-X.jar
 
 NOTE: Security Warning : Allow the application to create a desktop launcher.
 
