@@ -9,9 +9,8 @@ Here is a quick solution to deploy a first 'Hello World' component on a standalo
 
 Watch this on Vimeo!
 You can watch us on Vimeo doing the getting started J2SE :
-[http://vimeo.com/30186973](http://vimeo.com/30186973)
+## [http://vimeo.com/30186973](http://vimeo.com/30186973)
 
-<iframe src="http://player.vimeo.com/video/30186973?title=0&amp;byline=0&amp;portrait=0" width="400" height="225" frameborder="0" webkitAllowFullScreen allowFullScreen></iframe><p><a href="http://vimeo.com/30186973">Getting Started with Kevoree on a J2SE environment</a> from <a href="http://vimeo.com/user8826359">kevoree</a> on <a href="http://vimeo.com">Vimeo</a>.</p>
 
 **Prerequisites third party **
 
