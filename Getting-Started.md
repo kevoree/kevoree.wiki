@@ -198,8 +198,6 @@ Create a java class with the following source code:
 
 ```
 
-**Step 4.** Remove AppTest.java in your maven project
-
 Here's the resulting tree of the created project :
 
 	└── org.kevoree.samples.libJ2SE
