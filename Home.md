@@ -10,6 +10,9 @@ The following pages will guide your first steps among the Kevoree tools and conc
 
 [[Getting Started on Arduino|Getting started on arduino]] explains how to do the same on an Arduino platform.
 
+[[FAQ|FAQ]] Frequently Asked Questions regarding Kevoree
+
+
 [[Component model|Component model]]
 
 [[Annotations|Annotations]]
