@@ -1,4 +1,0 @@
-
-
-
-javaws -Xclearcache
