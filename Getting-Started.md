@@ -9,7 +9,7 @@ Here is a quick solution to deploy a first 'Hello World' component on a standalo
 
 Watch this on Vimeo!
 You can watch us on Vimeo doing the getting started J2SE :
-## [http://vimeo.com/30186973](http://vimeo.com/30186973)
+[http://vimeo.com/30186973](http://vimeo.com/30186973)
 
 
 **Prerequisites third party **
