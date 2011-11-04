@@ -127,54 +127,6 @@ mvn clean install
 
 The output  : 
 <code><pre>
-[INFO] Scanning for projects...
-[INFO]                                                                         
-[INFO] ------------------------------------------------------------------------
-[INFO] Building KevoreeArchetype default name 1.4.1-SNAPSHOT
-[INFO] ------------------------------------------------------------------------
-[INFO] 
-[INFO] --- maven-clean-plugin:2.4.1:clean (default-clean) @ org.kevoree.sample.typeid ---
-[INFO] Deleting /home/jed/Desktop/sample/org.kevoree.sample.typeid/target
-[INFO] 
-[INFO] --- org.kevoree.tools.annotation.mavenplugin:1.4.1-SNAPSHOT:generate (default) @ org.kevoree.sample.typeid ---
-[INFO] Source directory: /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/generated-sources/kevoree added
-[INFO] javac option: -cp
-[INFO] javac option: /home/jed/.m2/repository/org/slf4j/slf4j-jdk14/1.6.2/slf4j-jdk14-1.6.2.jar:/home/jed/.m2/repository/org/codehaus/plexus/plexus-utils/2.0.6/plexus-utils-2.0.6.jar:/home/jed/.m2/repository/org/codehaus/plexus/plexus-compiler-api/1.8.1/plexus-compiler-api-1.8.1.jar:/home/jed/.m2/repository/asm/asm/3.3.1/asm-3.3.1.jar:/home/jed/.m2/repository/asm/asm-commons/3.3.1/asm-commons-3.3.1.jar:/home/jed/.m2/repository/asm/asm-tree/3.3.1/asm-tree-3.3.1.jar:/home/jed/.m2/repository/org/scala-lang/scala-compiler/2.9.1/scala-compiler-2.9.1.jar:/home/jed/.m2/repository/org/sonatype/sisu/sisu-inject-bean/2.1.1/sisu-inject-bean-2.1.1.jar:/home/jed/.m2/repository/org/sonatype/sisu/sisu-guice/2.9.4/sisu-guice-2.9.4-no_aop.jar:/home/jed/.m2/repository/org/sonatype/aether/aether-util/1.11/aether-util-1.11.jar:/home/jed/.m2/repository/org/codehaus/plexus/plexus-interpolation/1.14/plexus-interpolation-1.14.jar:/home/jed/.m2/repository/org/codehaus/plexus/plexus-component-annotations/1.5.5/plexus-component-annotations-1.5.5.jar:/home/jed/.m2/repository/org/sonatype/plexus/plexus-sec-dispatcher/1.3/plexus-sec-dispatcher-1.3.jar:/home/jed/.m2/repository/org/sonatype/plexus/plexus-cipher/1.4/plexus-cipher-1.4.jar:/home/jed/.m2/repository/backport-util-concurrent/backport-util-concurrent/3.1/backport-util-concurrent-3.1.jar:/home/jed/.m2/repository/junit/junit/3.8.1/junit-3.8.1.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.merger/1.4.1-SNAPSHOT/org.kevoree.merger-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.model/1.4.1-SNAPSHOT/org.kevoree.model-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/tools/org.kevoree.tools.annotation.processor/1.4.1-SNAPSHOT/org.kevoree.tools.annotation.processor-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/javax/annotation/jsr250-api/1.0/jsr250-api-1.0.jar:/home/jed/.m2/repository/org/kevoree/tools/org.kevoree.tools.annotation.generator/1.4.1-SNAPSHOT/org.kevoree.tools.annotation.generator-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.api/1.4.1-SNAPSHOT/org.kevoree.api-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.adaptation.model/1.4.1-SNAPSHOT/org.kevoree.adaptation.model-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/tools/org.kevoree.tools.annotation.api/1.4.1-SNAPSHOT/org.kevoree.tools.annotation.api-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.basechecker/1.4.1-SNAPSHOT/org.kevoree.basechecker-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/jgrapht/jgrapht-jdk1.5/0.7.3/jgrapht-jdk1.5-0.7.3.jar:/home/jed/.m2/repository/org/kevoree/org.kevoree.framework/1.4.1-SNAPSHOT/org.kevoree.framework-1.4.1-SNAPSHOT.jar:/home/jed/.m2/repository/org/osgi/org.osgi.core/4.2.0/org.osgi.core-4.2.0.jar:/home/jed/.m2/repository/org/osgi/org.osgi.compendium/4.2.0/org.osgi.compendium-4.2.0.jar:/home/jed/.m2/repository/org/bsc/maven/maven-processor-plugin/2.0.5/maven-processor-plugin-2.0.5.jar:/home/jed/.m2/repository/org/scala-lang/scala-library/2.9.1/scala-library-2.9.1.jar:/home/jed/.m2/repository/org/slf4j/slf4j-api/1.6.1/slf4j-api-1.6.1.jar:/home/jed/Desktop/sample/org.kevoree.sample.typeid/src/main/resources:/home/jed/Desktop/sample/org.kevoree.sample.typeid/target/generated-sources/kevoree/KEV-INF:/home/jed/Desktop/sample/org.kevoree.sample.typeid/target/classes:/home/jed/.m2/repository/org/slf4j/slf4j-api/1.6.2/slf4j-api-1.6.2.jar:
-[INFO] javac option: -proc:only
-[INFO] javac option: -d
-[INFO] javac option: /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/classes
-[INFO] javac option: -s
-[INFO] javac option: /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/generated-sources/kevoree
-[INFO] diagnostic Note: Save Kevoree library
-[INFO] 
-[INFO] --- maven-resources-plugin:2.5:resources (default-resources) @ org.kevoree.sample.typeid ---
-[debug] execute contextualize
-[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
-[INFO] skip non existing resourceDirectory /home/jed/Desktop/sample/org.kevoree.sample.typeid/src/main/resources
-[INFO] Copying 1 resource to KEV-INF
-[INFO] 
-[INFO] --- maven-compiler-plugin:2.3.2:compile (default-compile) @ org.kevoree.sample.typeid ---
-[INFO] Compiling 4 source files to /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/classes
-[INFO] 
-[INFO] --- org.kevoree.tools.annotation.mavenplugin:1.4.1-SNAPSHOT:compile (default) @ org.kevoree.sample.typeid ---
-Scala compilation step begin on 6 files
-Scala compilation step complete in 6896 millisecondes 
-[INFO] 
-[INFO] --- maven-resources-plugin:2.5:testResources (default-testResources) @ org.kevoree.sample.typeid ---
-[debug] execute contextualize
-[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
-[INFO] skip non existing resourceDirectory /home/jed/Desktop/sample/org.kevoree.sample.typeid/src/testresources
-[INFO] 
-[INFO] --- maven-compiler-plugin:2.3.2:testCompile (default-testCompile) @ org.kevoree.sample.typeid ---
-[INFO] No sources to compile
-[INFO] 
-[INFO]  maven-surefire-plugin:2.10:test (default-test) @ org.kevoree.sample.typeid [INFO] 
-No tests to run.
--------------------------------------------------------
- T E S T S
--------------------------------------------------------
-Results :
-Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
 [INFO] 
 [INFO] --- maven-bundle-plugin:2.3.5:bundle (default-bundle) @ org.kevoree.sample.typeid ---
 [INFO] 
@@ -182,7 +134,7 @@ Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
 [INFO] Installing /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar to /home/jed/.m2/repository/org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar
 [INFO] Installing /home/jed/Desktop/sample/org.kevoree.sample.typeid/pom.xml to /home/jed/.m2/repository/org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.pom
 [INFO] 
-[INFO]maven-bundle-plugin:2.3.5:install (default-install) @ org.kevoree.sample.typeid
+[INFO] --- maven-bundle-plugin:2.3.5:install (default-install) @ org.kevoree.sample.typeid ---
 [INFO] Installing org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar
 [INFO] Writing OBR metadata
 [INFO] ------------------------------------------------------------------------
@@ -192,6 +144,7 @@ Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
 [INFO] Finished at: Fri Nov 04 14:55:47 CET 2011
 [INFO] Final Memory: 23M/259M
 [INFO] ------------------------------------------------------------------------
+
 </code></pre>
 
 NOTE: the directory org.kevoree.sample.typeid/target have to contain the file "org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar"
