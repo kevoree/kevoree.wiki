@@ -1,16 +1,9 @@
 Getting Started with Kevoree on a J2SE environment
 
-Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components. 
-
-Let's start with your first Kevoree application: Hello World!
+Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components.  Let's start with your first Kevoree application: Hello World!
 
 ## Quick start !
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
-
-Watch this on Vimeo!
-You can watch us on Vimeo doing the getting started J2SE :
-[http://vimeo.com/30186973](http://vimeo.com/30186973)
-
 
 **Prerequisites third party **
 
