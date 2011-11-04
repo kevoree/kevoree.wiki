@@ -10,7 +10,6 @@ You can watch us on Vimeo doing the getting started J2SE :
 
 
 **Prerequisites third party **
-
 <table border="1">
 <tbody>
 <tr>
