@@ -153,10 +153,6 @@ NOTE: the directory org.kevoree.sample.typeid/target have to contain the file "o
 
 *Execute the latest standalone kevoree runtime use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntimeSnapshot.php]].   
 
-* You can also start a Kevoree node with a console
-
-    java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
-
 NOTE: Security Warning : Allow the application to create a desktop launcher.
 
 * Edit the node name, keep-it in your mind, it is used as the ID with Kevoree graphical editor to push the model.
@@ -172,10 +168,6 @@ The following screenshots replay the steps
 **Step 7.** Create a model/configuration with the Kevoree graphical editor.
 
 * Execute the lastest kevoree configuration editor use the following JNLP link  [[http://dist.kevoree.org/KevoreeEditorSnapshot.php]]
-
-* You can also start a Kevoree editor with a console
-
-    java -Dnode.name="xyz" -jar org.kevoree.tools.ui.editor.standalone-X.jar
 
 NOTE: Security Warning : Allow the application to create a desktop launcher.
 
