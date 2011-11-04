@@ -101,6 +101,7 @@ package: org.kevoree.sample.typeid
 </code></pre>
 
 Here's the resulting tree of the created project :
+<pre><code>
 jed@jed:~/sample$ tree
 └── org.kevoree.sample.typeid
     ├── pom.xml
@@ -120,5 +121,4 @@ jed@jed:~/sample$ tree
                                                     ├── HelloProducerComponent.java
                                                     ├── HelloProducerThread.java
                                                     └── HelloProductionListener.java
-
-13 directories, 5 files
+</code></pre>
