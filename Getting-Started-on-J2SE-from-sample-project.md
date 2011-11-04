@@ -49,6 +49,7 @@ Step 1. Create maven project (command line or with your favorite IDE)
 mvn archetype:generate -DarchetypeGroupId=org.kevoree.library.archetype.javase -DarchetypeArtifactId=org.kevoree.library.archetype.javase.helloworld -DarchetypeVersion=1.4.1-SNAPSHOT -DgroupId=org.kevoree.sample -DartifactId=org.kevoree.sample.typeid -Dversion=1.4.1-SNAPSHOT -DarchetypeRepository=http://maven.kevoree.org/snapshots -Dpackage=org.kevoree.sample.typeid
 </code></pre>
 
+The result of the command : 
 <pre><code>
 [INFO] Scanning for projects...
 [INFO]                                                                         
@@ -98,3 +99,26 @@ package: org.kevoree.sample.typeid
 [INFO] Final Memory: 8M/74M
 [INFO] ------------------------------------------------------------------------
 </code></pre>
+
+Here's the resulting tree of the created project :
+jed@jed:~/sample$ tree
+└── org.kevoree.sample.typeid
+    ├── pom.xml
+    └── src
+        └── main
+            └── java
+                └── org
+                    └── kevoree
+                        └── library
+                            └── javase
+                                └── helloworld
+                                    └── org
+                                        └── kevoree
+                                            └── sample
+                                                └── typeid
+                                                    ├── HelloConsumerComponent.java
+                                                    ├── HelloProducerComponent.java
+                                                    ├── HelloProducerThread.java
+                                                    └── HelloProductionListener.java
+
+13 directories, 5 files
