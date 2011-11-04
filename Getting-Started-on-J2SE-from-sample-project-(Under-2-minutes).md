@@ -145,7 +145,7 @@ The following screenshots replay the steps
 
 ![kevoree runtime](https://github.com/dukeboard/kevoree/blob/master/kevoree-docs/figures/getstarted/kevoree_runtime.png?raw=true)
 
-![kevoree running node](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime_running.png?raw=true)
+![kevoree running node](https://github.com/dukeboard/kevoree/blob/master/kevoree-docs/figures/getstarted/kevoree_runtime_running.png?raw=true)
 
 **Step 7.** Create a model/configuration with the Kevoree graphical editor.
 
