@@ -122,3 +122,53 @@ jed@jed:~/sample$ tree
                                                     ├── HelloProducerThread.java
                                                     └── HelloProductionListener.java
 </code></pre>
+
+This command is needed to build your package but also to add it on your local maven repository.
+
+NOTE: the directory org.kevoree.samples.libJ2SE/target have to contain the file "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar"
+
+**Step 6.** Start a kevoree node on your workstation
+
+*Execute the latest standalone kevoree runtime use the following JNLP link [[http://dist.kevoree.org/KevoreeRuntimeSnapshot.php]].   
+
+* You can also start a Kevoree node with a console
+
+    java -Dnode.name="xyz" -jar org.kevoree.platform.osgi.standalone-xxx.jar
+
+NOTE: Security Warning : Allow the application to create a desktop launcher.
+
+* Edit the node name, keep-it in your mind, it is used as the ID with Kevoree graphical editor to push the model.
+* Select the node type : RestNode 
+* Click-on the button ok 
+
+The following screenshots replay the steps 
+
+![kevoree runtime](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime.png?raw=true)
+
+![kevoree running node](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime_running.png?raw=true)
+
+**Step 7.** Create a model/configuration with the Kevoree graphical editor.
+
+* Execute the lastest kevoree configuration editor use the following JNLP link  [[http://dist.kevoree.org/KevoreeEditorSnapshot.php]]
+
+* You can also start a Kevoree editor with a console
+
+    java -Dnode.name="xyz" -jar org.kevoree.tools.ui.editor.standalone-X.jar
+
+NOTE: Security Warning : Allow the application to create a desktop launcher.
+
+* Select Model->Merge Lib to load the jar file containing your newly created component "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar". Your component appears on the left of the editor
+
+* Select Model->Merge Base Stable Lib 
+
+![merge lib](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/merge_lib.png?raw=true)
+
+* Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
+
+![drag drop](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/drag_drop.png?raw=true)
+
+* click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
+
+![push](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/push.png?raw=true)
+Bundles/components are provisioned on your Kevoree node using maven URIs.
+By default bundles are provisionned first from you local maven repository (associated to your user name) then from the repositories that are specified in the pom.xml of the components, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
