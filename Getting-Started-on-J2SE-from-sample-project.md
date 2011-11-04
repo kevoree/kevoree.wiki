@@ -56,9 +56,9 @@ mvn archetype:generate -DarchetypeGroupId=org.kevoree.library.archetype.javase -
 [INFO] Building Maven Stub Project (No POM) 1
 [INFO] ------------------------------------------------------------------------
 [INFO] 
-[INFO] >>> maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom >>>
+[INFO]  maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom 
 [INFO] 
-[INFO] <<< maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom <<<
+[INFO] maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom 
 [INFO] 
 [INFO] --- maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom ---
 [INFO] Generating project in Interactive mode
@@ -76,7 +76,7 @@ groupId: org.kevoree.sample
 artifactId: org.kevoree.sample.typeid
 version: 1.4.1-SNAPSHOT
 package: org.kevoree.sample.typeid
- Y: : 
+ Y: :  Y
 [INFO] ----------------------------------------------------------------------------
 [INFO] Using following parameters for creating project from Archetype: org.kevoree.library.archetype.javase.helloworld:1.4.1-SNAPSHOT
 [INFO] ----------------------------------------------------------------------------
