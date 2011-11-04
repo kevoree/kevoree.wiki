@@ -163,23 +163,18 @@ Scala compilation step complete in 6896 millisecondes
 [INFO] --- maven-resources-plugin:2.5:testResources (default-testResources) @ org.kevoree.sample.typeid ---
 [debug] execute contextualize
 [WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
-[INFO] skip non existing resourceDirectory /home/jed/Desktop/sample/org.kevoree.sample.typeid/src/test/resources
+[INFO] skip non existing resourceDirectory /home/jed/Desktop/sample/org.kevoree.sample.typeid/src/testresources
 [INFO] 
 [INFO] --- maven-compiler-plugin:2.3.2:testCompile (default-testCompile) @ org.kevoree.sample.typeid ---
 [INFO] No sources to compile
 [INFO] 
-[INFO] --- maven-surefire-plugin:2.10:test (default-test) @ org.kevoree.sample.typeid ---
-[INFO] No tests to run.
-[INFO] Surefire report directory: /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/surefire-reports
-
+[INFO]  maven-surefire-plugin:2.10:test (default-test) @ org.kevoree.sample.typeid [INFO] 
+No tests to run.
 -------------------------------------------------------
  T E S T S
 -------------------------------------------------------
-
 Results :
-
 Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
-
 [INFO] 
 [INFO] --- maven-bundle-plugin:2.3.5:bundle (default-bundle) @ org.kevoree.sample.typeid ---
 [INFO] 
@@ -187,7 +182,7 @@ Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
 [INFO] Installing /home/jed/Desktop/sample/org.kevoree.sample.typeid/target/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar to /home/jed/.m2/repository/org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar
 [INFO] Installing /home/jed/Desktop/sample/org.kevoree.sample.typeid/pom.xml to /home/jed/.m2/repository/org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.pom
 [INFO] 
-[INFO] --- maven-bundle-plugin:2.3.5:install (default-install) @ org.kevoree.sample.typeid ---
+[INFO]maven-bundle-plugin:2.3.5:install (default-install) @ org.kevoree.sample.typeid
 [INFO] Installing org/kevoree/sample/org.kevoree.sample.typeid/1.4.1-SNAPSHOT/org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar
 [INFO] Writing OBR metadata
 [INFO] ------------------------------------------------------------------------
