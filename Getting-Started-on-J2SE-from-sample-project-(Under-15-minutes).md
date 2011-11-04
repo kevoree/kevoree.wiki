@@ -167,5 +167,9 @@ NOTE: Security Warning : Allow the application to create a desktop launcher.
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
 ![push](https://github.com/dukeboard/kevoree/blob/master/kevoree-docs/figures/getstarted/push_prod_consommateur.png?raw=true)
+
 Bundles/components are provisioned on your Kevoree node using maven URIs.
 By default bundles are provisionned first from you local maven repository (associated to your user name) then from the repositories that are specified in the pom.xml of the components, and finally then from others kevoree nodes of your model configuration. Thus you needs to create node configuration for provisionning only when you want to deploy components on remote nodes.
+
+
+![push](https://github.com/dukeboard/kevoree/raw/master/kevoree-docs/figures/getstarted/result.png?raw=true)
