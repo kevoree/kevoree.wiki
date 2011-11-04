@@ -165,7 +165,7 @@ NOTE: Security Warning : Allow the application to create a desktop launcher.
 
 * Drag and drop a component in the node you have created above. Click on the newly created component instance and change its 'name attribute.
 
-![drag drop](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/producteur_consommateur.png?raw=true)
+![drag drop](https://github.com/dukeboard/kevoree/blob/master/kevoree-docs/figures/getstarted/producteur_consommateur.png?raw=true)
 
 * click on the node, then on 'push' to send your configuration to the node started above. Check the output of the node console.
 
