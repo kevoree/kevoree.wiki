@@ -45,7 +45,6 @@ Step 1. Create maven project base on an Archetype (command line)
 <pre><code>
 mvn archetype:generate -DarchetypeGroupId=org.kevoree.library.archetype.javase -DarchetypeArtifactId=org.kevoree.library.archetype.javase.helloworld -DarchetypeVersion=1.4.1-SNAPSHOT -DgroupId=org.kevoree.sample -DartifactId=org.kevoree.sample.typeid -Dversion=1.4.1-SNAPSHOT -DarchetypeRepository=http://maven.kevoree.org/snapshots -Dpackage=org.kevoree.sample.typeid
 </code></pre>
-
 The output  : 
 <pre><code>
 [INFO] Scanning for projects...
@@ -123,10 +122,10 @@ jed@jed:~/sample$ tree
 **Step 5.** Build your newly created package
 
     mvn clean install 
-
 This command is needed to build your package but also to add it on your local maven repository.
 mvn clean install
 
+The output  : 
 <code><pre>
 [INFO] Scanning for projects...
 [INFO]                                                                         
