@@ -6,7 +6,7 @@ Kevoree is a component platform, the best way to evaluate it is to play with it 
 Here is a quick solution to deploy a first 'Hello World' component on a standalone node (on your your workstation).
 Watch this on Vimeo!
 You can watch us on Vimeo doing the getting started J2SE :
-[http://vimeo.com/30186973](http://vimeo.com/30186973)
+[http://vimeo.com/31602358](http://vimeo.com/31602358)
 
 
 **Prerequisites third party **
