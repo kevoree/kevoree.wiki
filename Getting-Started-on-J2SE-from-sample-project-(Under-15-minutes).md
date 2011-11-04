@@ -37,12 +37,12 @@ Default locale: fr_FR, platform encoding: UTF-8
 OS name: "linux" version: "2.6.38-11-generic" arch: "amd64" Family: "unix"
 </code></pre>
 
-Step 1. Create maven project (command line or with your favorite IDE)
+Step 1. Create maven project base on an Archetype (command line)
 <pre><code>
 mvn archetype:generate -DarchetypeGroupId=org.kevoree.library.archetype.javase -DarchetypeArtifactId=org.kevoree.library.archetype.javase.helloworld -DarchetypeVersion=1.4.1-SNAPSHOT -DgroupId=org.kevoree.sample -DartifactId=org.kevoree.sample.typeid -Dversion=1.4.1-SNAPSHOT -DarchetypeRepository=http://maven.kevoree.org/snapshots -Dpackage=org.kevoree.sample.typeid
 </code></pre>
 
-The result of the command : 
+The output  : 
 <pre><code>
 [INFO] Scanning for projects...
 [INFO]                                                                         
@@ -116,9 +116,13 @@ jed@jed:~/sample$ tree
                                                     └── HelloProductionListener.java
 </code></pre>
 
+**Step 5.** Build your newly created package
+
+    mvn clean install 
+
 This command is needed to build your package but also to add it on your local maven repository.
 
-NOTE: the directory org.kevoree.samples.libJ2SE/target have to contain the file "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar"
+NOTE: the directory org.kevoree.sample.typeid/target have to contain the file "org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar"
 
 **Step 6.** Start a kevoree node on your workstation
 
