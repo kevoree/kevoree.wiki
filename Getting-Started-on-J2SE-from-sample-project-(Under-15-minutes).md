@@ -154,7 +154,7 @@ The following screenshots replay the steps
 
 NOTE: Security Warning : Allow the application to create a desktop launcher.
 
-* Select Model->Merge Lib to load the jar file containing your newly created component "org.kevoree.samples.libJ2SE-1.0.0-SNAPSHOT.jar". Your component appears on the left of the editor
+* Select Model->Merge Lib to load the jar file containing your newly created component "org.kevoree.sample.typeid-1.4.1-SNAPSHOT.jar". Your component appears on the left of the editor
 
 * Select Model->Merge Base Stable Lib 
 
