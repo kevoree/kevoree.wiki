@@ -48,3 +48,53 @@ Step 1. Create maven project (command line or with your favorite IDE)
 <pre><code>
 mvn archetype:generate -DarchetypeGroupId=org.kevoree.library.archetype.javase -DarchetypeArtifactId=org.kevoree.library.archetype.javase.helloworld -DarchetypeVersion=1.4.1-SNAPSHOT -DgroupId=org.kevoree.sample -DartifactId=org.kevoree.sample.typeid -Dversion=1.4.1-SNAPSHOT -DarchetypeRepository=http://maven.kevoree.org/snapshots -Dpackage=org.kevoree.sample.typeid
 </code></pre>
+
+<pre><code>
+[INFO] Scanning for projects...
+[INFO]                                                                         
+[INFO] ------------------------------------------------------------------------
+[INFO] Building Maven Stub Project (No POM) 1
+[INFO] ------------------------------------------------------------------------
+[INFO] 
+[INFO] >>> maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom >>>
+[INFO] 
+[INFO] <<< maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom <<<
+[INFO] 
+[INFO] --- maven-archetype-plugin:2.1:generate (default-cli) @ standalone-pom ---
+[INFO] Generating project in Interactive mode
+[INFO] Archetype defined by properties
+Downloading: http://maven.kevoree.org/snapshots/org/kevoree/library/archetype/javase/org.kevoree.library.archetype.javase.helloworld/1.4.1-SNAPSHOT/maven-metadata.xml
+Downloaded: http://maven.kevoree.org/snapshots/org/kevoree/library/archetype/javase/org.kevoree.library.archetype.javase.helloworld/1.4.1-SNAPSHOT/maven-metadata.xml (420 B at 0.5 KB/sec)
+Downloading: http://maven.kevoree.org/snapshots/org/kevoree/library/archetype/javase/org.kevoree.library.archetype.javase.helloworld/1.4.1-SNAPSHOT/maven-metadata.xml
+Downloaded: http://maven.kevoree.org/snapshots/org/kevoree/library/archetype/javase/org.kevoree.library.archetype.javase.helloworld/1.4.1-SNAPSHOT/maven-metadata.xml (420 B at 19.5 KB/sec)
+[INFO] Using property: groupId = org.kevoree.sample
+[INFO] Using property: artifactId = org.kevoree.sample.typeid
+[INFO] Using property: version = 1.4.1-SNAPSHOT
+[INFO] Using property: package = org.kevoree.sample.typeid
+Confirm properties configuration:
+groupId: org.kevoree.sample
+artifactId: org.kevoree.sample.typeid
+version: 1.4.1-SNAPSHOT
+package: org.kevoree.sample.typeid
+ Y: : 
+[INFO] ----------------------------------------------------------------------------
+[INFO] Using following parameters for creating project from Archetype: org.kevoree.library.archetype.javase.helloworld:1.4.1-SNAPSHOT
+[INFO] ----------------------------------------------------------------------------
+[INFO] Parameter: groupId, Value: org.kevoree.sample
+[INFO] Parameter: artifactId, Value: org.kevoree.sample.typeid
+[INFO] Parameter: version, Value: 1.4.1-SNAPSHOT
+[INFO] Parameter: package, Value: org.kevoree.sample.typeid
+[INFO] Parameter: packageInPathFormat, Value: org/kevoree/sample/typeid
+[INFO] Parameter: package, Value: org.kevoree.sample.typeid
+[INFO] Parameter: version, Value: 1.4.1-SNAPSHOT
+[INFO] Parameter: groupId, Value: org.kevoree.sample
+[INFO] Parameter: artifactId, Value: org.kevoree.sample.typeid
+[INFO] project created from Archetype in dir: /home/jed/sample/org.kevoree.sample.typeid
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time: 3.907s
+[INFO] Finished at: Fri Nov 04 11:34:19 CET 2011
+[INFO] Final Memory: 8M/74M
+[INFO] ------------------------------------------------------------------------
+</code></pre>
