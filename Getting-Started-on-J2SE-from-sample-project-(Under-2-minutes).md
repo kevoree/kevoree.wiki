@@ -143,7 +143,7 @@ NOTE: Security Warning : Allow the application to create a desktop launcher.
 
 The following screenshots replay the steps 
 
-![kevoree runtime](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime.png?raw=true)
+![kevoree runtime](https://github.com/dukeboard/kevoree/blob/master/kevoree-docs/figures/getstarted/kevoree_runtime.png?raw=true)
 
 ![kevoree running node](https://github.com/dukeboard/kevoree/blob/1.4.0-SNAPSHOT/kevoree-docs/figures/getstarted/kevoree_runtime_running.png?raw=true)
 
