@@ -1,4 +1,4 @@
-Getting Started with Kevoree on a J2SE environment
+Getting Started with Kevoree 1.4.1 on a J2SE environment only in 5 minutes ! 
 
 Kevoree is a component platform, the best way to evaluate it is to play with it and define your own components.  Let's start with your first Kevoree application: Hello World!
 
