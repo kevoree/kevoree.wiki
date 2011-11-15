@@ -8,13 +8,19 @@ The command tblock surounds  other script commands
 
 ## Kev script commands
 
+<html>
+<head>
+</head>
+<body>
 <table border="1">
 <tbody>
 <tr>
 <th style="text-align: center;"><strong>Syntax</strong></th>
 <th style="text-align: center;"><strong>Description</strong></th>
-<td style="vertical-align: top; text-align: center;"><strong>&nbsp;Options<br>
+<td style="vertical-align: top; text-align: center;"><strong>Options<br>
 </strong></td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 <tr>
 <td><name>addNode &lt;name&gt; : &lt;nodeType&gt;<nodeType></nodeType></name><br>
@@ -24,10 +30,14 @@ The command tblock surounds  other script commands
 <td style="vertical-align: top;">Node creation with a specific
 network address <br>
 addNode : network {"KEVOREE.remote.node.ip"="192.168.1.105"}</td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 <tr>
 <td>addNode &lt;node name&gt; : &lt;nodeType&gt; <node name=""> </node></td>
 <td style="text-align: center;">Node removal</td>
+<td style="vertical-align: top;"><br>
+</td>
 <td style="vertical-align: top;"><br>
 </td>
 </tr>
@@ -39,12 +49,16 @@ type=""> </component></node></component></td>
 <td style="vertical-align: top;">&nbsp;addComponent &lt;component
 Name&gt;@&lt;node name&gt; : &lt;component type&gt; {&lt;attribute
 name&gt; = "value", ...}</td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 <tr>
 <td style="vertical-align: top;">removeComponent &lt;component
 Name&gt;@&lt;node name&gt;</td>
 <td style="vertical-align: top; text-align: center;">Component
 Instance removal</td>
+<td style="vertical-align: top;"><br>
+</td>
 <td style="vertical-align: top;"><br>
 </td>
 </tr>
@@ -57,12 +71,16 @@ component instance<br>
 from one node to another</td>
 <td style="vertical-align: top;"><br>
 </td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 <tr>
 <td style="vertical-align: top;">addChannel &lt;channel name&gt;
 : &lt;channel type&gt;</td>
 <td style="vertical-align: top; text-align: center;">Channel
 creation</td>
+<td style="vertical-align: top;"><br>
+</td>
 <td style="vertical-align: top;"><br>
 </td>
 </tr>
@@ -73,11 +91,15 @@ name&gt;</td>
 removal </td>
 <td style="vertical-align: top;"><br>
 </td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 <tr>
 <td style="vertical-align: top;">bind &lt;component
 name&gt;.&lt;port name&gt;@&lt;node name&gt; =&gt; &lt;channel name&gt;</td>
 <td style="vertical-align: top; text-align: center;">Port binding</td>
+<td style="vertical-align: top;"><br>
+</td>
 <td style="vertical-align: top;"><br>
 </td>
 </tr>
@@ -90,9 +112,14 @@ removal<br>
 </td>
 <td style="vertical-align: top;"><br>
 </td>
+<td style="vertical-align: top;"><br>
+</td>
 </tr>
 </tbody>
 </table>
+</body>
+</html>
+
 
 
 TBC
