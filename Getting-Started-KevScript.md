@@ -1,17 +1,13 @@
 KevScript is a scripting language that allows to modify a model, either from the kev script window of the graphical editor, or from a java source code
 
-## Kev script commands
-
-
 ### Starting and ending script
 
 The command tblock surounds  other script commands
-
     tblock { <script commands> }
-<html>
-<head>
-</head>
-<body>
+
+
+## Kev script commands
+
 <table border="1">
 <tbody>
 <tr>
