@@ -121,18 +121,15 @@ kevScriptInterpreter.interpret(script);
 
 1- Create two nodes a channel 
 <pre><code>
-tblock { 
+tblock 
+{ 
  addNode node1 : JavaSENode
- addNode node2 : JavaSENode
- 
+ addNode node2 : JavaSENode 
  addComponent fake1@node1 : FakeConsole { } 
  addComponent fake2@node2 : FakeConsole { } 
- 
  addChannel  mysockChannel : SocketChannel {  }
- 
  bind fake1.textEntered@node1 => mysockChannel
  bind fake2.showText@node2 => mysockChannel
- 
-updateDictionary mysockChannel { port="10000"}
- }
+ updateDictionary mysockChannel { port="10000"}
+}
 </pre></code>
