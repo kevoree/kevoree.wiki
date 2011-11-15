@@ -118,6 +118,8 @@ Using kev script editor and interpretor from the Kevoree graphical editor
 KevScript -> Open Editor
 Calling kev script interpretor from a node
 
+![KevScript Editor](https://github.com/dukeboard/kevoree/raw/master/kevoree-docs/figures/KevScript/kevScript.png)
+
 The interface org.kevoree.api.service.core.script.ScriptInterpreter gives access to the script interpreter. See below an example of use.
 
         bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
