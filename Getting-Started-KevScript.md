@@ -2,80 +2,107 @@ KevScript is a scripting language that allows to modify a model, either from the
 
 ## Kev script commands
 
+
 ### Starting and ending script
 
 The command tblock surounds  other script commands
 
     tblock { <script commands> }
 
-### Node creation
-
-    addNode <name> : <nodeType>
-
-Node creation with a specific network address
-
-    addNode <node name> : <nodeType>
-    network <node name> {"KEVOREE.remote.node.ip"="192.168.1.105"} 
-
-### Node removal
-     removeNode <node name> 
-
-### Component Instance creation
-
-    addComponent <component Name>@<node name> : <component type>
-    addComponent <component Name>@<node name> : <component type> {<attribute name> = "value", ...}
-
-### Component Instance removal
-
-    removeComponent <component Name>@<node name>
-
-### Moving component instance from one node to another
-
-    moveComponent <component Name>@<node name> => <node name>
-
-### Channel creation
-
-    addChannel <channel name> : <channel type>
-
-### Channel removal 
-
-    removeChannel <channel name>
-
-### Port binding
-
-    bind <component name>.<port name>@<node name> => <channel name>
-
-### Binding removal
-
-    unbind <ComponentName>.<PortName>@<NodeName> => <ChannelName>
-
-
-TBC 
-
-* updateDictionary 
-* addGroup
-* removeGroup
-* createComponentType
-* createChannelType
-* addPortType
-* addLibrary
-* removeLibrary
-* addToGroup
-* removeFromGroup
-* network
-
-## Using kev script editor and interpretor from the Kevoree graphical editor
-
-KevScript -> Open Editor
-
-## Calling kev script interpretor from a node
-
-The interface org.kevoree.api.service.core.script.ScriptInterpreter gives access to the script interpreter.
-See below an example of use.
-
-```java
-        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
-        ServiceReference sr bundleContext.getServiceReference(ScriptInterpreter.class.getName());
-        ScriptInterpreter kevScriptInterpreter = (ScriptInterpreter) bundleContext.getService(sr);
-        String script = "tblock { ... addComponent ...  }";
-        kevScriptInterpreter.interpret(script);
+<table border="1">
+<tbody>
+<tr>
+<th style="text-align: center;"><strong>Syntax</strong></th>
+<th style="text-align: center;"><strong>Description</strong></th>
+<td style="vertical-align: top; text-align: center;"><strong>&nbsp;Options<br>
+</strong></td>
+</tr>
+<tr style="font-weight: bold;" align="center">
+<td colspan="3" rowspan="1" style="vertical-align: top;"><big>
+Node</big></td>
+</tr>
+<tr>
+<td><name>addNode &lt;name&gt; : &lt;nodeType&gt;<nodeType></nodeType></name><br>
+</td>
+<td style="text-align: center;"> Node creation <br>
+<node name=""><nodeType><node name=""> </node></nodeType></node></td>
+<td style="vertical-align: top;">Node creation with a specific
+network address :<br>
+addNode : network {"KEVOREE.remote.node.ip"="192.168.1.105"}</td>
+</tr>
+<tr>
+<td>addNode &lt;node name&gt; : &lt;nodeType&gt; <node name=""> </node></td>
+<td style="text-align: center;">Node removal</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr style="font-weight: bold;" align="center">
+<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Component</big></td>
+</tr>
+<tr>
+<td>addComponent &lt;component Name&gt;@&lt;node name&gt; :
+&lt;component type&gt;<component name=""><node name=""> <component
+type=""> </component></node></component></td>
+<td style="text-align: center;"> Component Instance creation</td>
+<td style="vertical-align: top;">&nbsp;addComponent &lt;component
+Name&gt;@&lt;node name&gt; : &lt;component type&gt; {&lt;attribute
+name&gt; = "value", ...}</td>
+</tr>
+<tr>
+<td style="vertical-align: top;">removeComponent &lt;component
+Name&gt;@&lt;node name&gt;</td>
+<td style="vertical-align: top; text-align: center;">Component
+Instance removal</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top;">moveComponent &lt;component
+Name&gt;@&lt;node name&gt; =&gt; &lt;node name&gt;<br>
+</td>
+<td style="vertical-align: top; text-align: center;">Moving
+component instance from one node to another</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr style="font-weight: bold;" align="center">
+<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Channel</big></td>
+</tr>
+<tr>
+<td style="vertical-align: top;">addChannel &lt;channel name&gt;
+: &lt;channel type&gt;</td>
+<td style="vertical-align: top; text-align: center;">Channel
+creation</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top;">removeChannel &lt;channel
+name&gt;</td>
+<td style="vertical-align: top; text-align: center;">Channel
+removal </td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr style="font-weight: bold;" align="center">
+<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Binding</big></td>
+</tr>
+<tr>
+<td style="vertical-align: top;">bind &lt;component
+name&gt;.&lt;port name&gt;@&lt;node name&gt; =&gt; &lt;channel name&gt;</td>
+<td style="vertical-align: top; text-align: center;">Port binding</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+<tr>
+<td style="vertical-align: top;">&nbsp;&nbsp;&nbsp; unbind
+&lt;ComponentName&gt;.&lt;PortName&gt;@&lt;NodeName&gt; =&gt;
+&lt;ChannelName&gt;</td>
+<td style="vertical-align: top; text-align: center;">Binding
+removal<br>
+</td>
+<td style="vertical-align: top;"><br>
+</td>
+</tr>
+</tbody>
+</table>
