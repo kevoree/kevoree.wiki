@@ -1,4 +1,4 @@
-Kev script is a scripting language that allows to modify a model, either from the kev script window of the graphical editor, or from a java source code
+KevScript is a scripting language that allows to modify a model, either from the kev script window of the graphical editor, or from a java source code
 
 ## Kev script commands
 
