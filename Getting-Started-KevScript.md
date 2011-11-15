@@ -8,18 +8,17 @@ KevScript is a scripting language that allows to modify a model, either from the
 The command tblock surounds  other script commands
 
     tblock { <script commands> }
-
+<html>
+<head>
+</head>
+<body>
 <table border="1">
 <tbody>
 <tr>
 <th style="text-align: center;"><strong>Syntax</strong></th>
 <th style="text-align: center;"><strong>Description</strong></th>
-<td text-align: center;"><strong>&nbsp;Options<br>
+<td style="vertical-align: top; text-align: center;"><strong>&nbsp;Options<br>
 </strong></td>
-</tr>
-<tr style="font-weight: bold;" align="center">
-<td colspan="3" rowspan="1" style="vertical-align: top;"><big>
-Node</big></td>
 </tr>
 <tr>
 <td><name>addNode &lt;name&gt; : &lt;nodeType&gt;<nodeType></nodeType></name><br>
@@ -27,7 +26,7 @@ Node</big></td>
 <td style="text-align: center;"> Node creation <br>
 <node name=""><nodeType><node name=""> </node></nodeType></node></td>
 <td style="vertical-align: top;">Node creation with a specific
-network address :<br>
+network address <br>
 addNode : network {"KEVOREE.remote.node.ip"="192.168.1.105"}</td>
 </tr>
 <tr>
@@ -35,9 +34,6 @@ addNode : network {"KEVOREE.remote.node.ip"="192.168.1.105"}</td>
 <td style="text-align: center;">Node removal</td>
 <td style="vertical-align: top;"><br>
 </td>
-</tr>
-<tr style="font-weight: bold;" align="center">
-<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Component</big></td>
 </tr>
 <tr>
 <td>addComponent &lt;component Name&gt;@&lt;node name&gt; :
@@ -61,12 +57,10 @@ Instance removal</td>
 Name&gt;@&lt;node name&gt; =&gt; &lt;node name&gt;<br>
 </td>
 <td style="vertical-align: top; text-align: center;">Moving
-component instance from one node to another</td>
+component instance<br>
+from one node to another</td>
 <td style="vertical-align: top;"><br>
 </td>
-</tr>
-<tr style="font-weight: bold;" align="center">
-<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Channel</big></td>
 </tr>
 <tr>
 <td style="vertical-align: top;">addChannel &lt;channel name&gt;
@@ -83,9 +77,6 @@ name&gt;</td>
 removal </td>
 <td style="vertical-align: top;"><br>
 </td>
-</tr>
-<tr style="font-weight: bold;" align="center">
-<td colspan="3" rowspan="1" style="vertical-align: top;"><big>Binding</big></td>
 </tr>
 <tr>
 <td style="vertical-align: top;">bind &lt;component
@@ -106,3 +97,6 @@ removal<br>
 </tr>
 </tbody>
 </table>
+</body>
+</html>
+
