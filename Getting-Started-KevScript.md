@@ -14,7 +14,7 @@ The command tblock surounds  other script commands
 <tr>
 <th style="text-align: center;"><strong>Syntax</strong></th>
 <th style="text-align: center;"><strong>Description</strong></th>
-<td style="vertical-align: top; text-align: center;"><strong>&nbsp;Options<br>
+<td text-align: center;"><strong>&nbsp;Options<br>
 </strong></td>
 </tr>
 <tr style="font-weight: bold;" align="center">
