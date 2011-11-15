@@ -1,11 +1,7 @@
 KevScript is a scripting language that allows to modify a model, either from the kev script window of the graphical editor, or from a java source code
-
-### Starting and ending script
-
 ###The command tblock surounds  other script commands
     tblock { <script commands> }
-
-## Kev script commands
+###Kev script commands
 <table border="1">
 <tbody>
 <tr>
@@ -91,6 +87,7 @@ removal<br>
 </tr>
 </tbody>
 </table>
+
 TBC
 
     updateDictionary
@@ -105,19 +102,37 @@ TBC
     removeFromGroup
     network
 
+### Kev script Editor and Interpreter
 Using kev script editor and interpretor from the Kevoree graphical editor
-
 KevScript -> Open Editor
-Calling kev script interpretor from a node
+Calling kev script interpretor from a node.
 
 ![KevScript Editor](https://github.com/dukeboard/kevoree/raw/master/kevoree-docs/figures/KevScript/kevScript.png)
 
 The interface org.kevoree.api.service.core.script.ScriptInterpreter gives access to the script interpreter. See below an example of use.
+<pre><code>bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
+ServiceReference sr bundleContext.getServiceReference(ScriptInterpreter.class.getName());
+ScriptInterpreter kevScriptInterpreter = (ScriptInterpreter) bundleContext.getService(sr);
+String script = "tblock { ... addComponent ...  }";
+kevScriptInterpreter.interpret(script);
+</pre></code>
 
-        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
-        ServiceReference sr bundleContext.getServiceReference(ScriptInterpreter.class.getName());
-        ScriptInterpreter kevScriptInterpreter = (ScriptInterpreter) bundleContext.getService(sr);
-        String script = "tblock { ... addComponent ...  }";
-        kevScriptInterpreter.interpret(script);
+### Examples
 
-
+1- Create two nodes a channel 
+<pre><code>
+tblock { 
+ addNode node1 : JavaSENode
+ addNode node2 : JavaSENode
+ 
+ addComponent fake1@node1 : FakeConsole { } 
+ addComponent fake2@node2 : FakeConsole { } 
+ 
+ addChannel  mysockChannel : SocketChannel {  }
+ 
+ bind fake1.textEntered@node1 => mysockChannel
+ bind fake2.showText@node2 => mysockChannel
+ 
+updateDictionary mysockChannel { port="10000"}
+ }
+</pre></code>
