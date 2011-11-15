@@ -97,6 +97,33 @@ removal<br>
 </tr>
 </tbody>
 </table>
-</body>
-</html>
+
+
+TBC
+
+    updateDictionary
+    addGroup
+    removeGroup
+    createComponentType
+    createChannelType
+    addPortType
+    addLibrary
+    removeLibrary
+    addToGroup
+    removeFromGroup
+    network
+
+Using kev script editor and interpretor from the Kevoree graphical editor
+
+KevScript -> Open Editor
+Calling kev script interpretor from a node
+
+The interface org.kevoree.api.service.core.script.ScriptInterpreter gives access to the script interpreter. See below an example of use.
+
+        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
+        ServiceReference sr bundleContext.getServiceReference(ScriptInterpreter.class.getName());
+        ScriptInterpreter kevScriptInterpreter = (ScriptInterpreter) bundleContext.getService(sr);
+        String script = "tblock { ... addComponent ...  }";
+        kevScriptInterpreter.interpret(script);
+
 
