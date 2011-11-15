@@ -94,6 +94,7 @@ package: org.kevoree.sample.typeid
 [INFO] Final Memory: 8M/74M
 [INFO] ------------------------------------------------------------------------
 </code></pre>
+Or download via https://github.com/dukeboard/kevoree/raw/master/kevoree-docs/org.kevoree.sample.typeid.zip
 
 Here's the resulting tree of the created project :
 <pre><code>
