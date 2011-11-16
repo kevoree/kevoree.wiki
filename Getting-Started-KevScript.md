@@ -125,11 +125,15 @@ tblock
 { 
  addNode node1 : JavaSENode
  addNode node2 : JavaSENode 
+ addGroup sync: RestGroup 
+ addToGroup sync *
+ updateDictionary sync { port="8000"}@node1,{ port="8001"}@node2 
  addComponent fake1@node1 : FakeConsole { } 
  addComponent fake2@node2 : FakeConsole { } 
  addChannel  mysockChannel : SocketChannel {  }
  bind fake1.textEntered@node1 => mysockChannel
  bind fake2.showText@node2 => mysockChannel
- updateDictionary mysockChannel { port="10000"}
+ updateDictionary mysockChannel { port="9001"}@node1,{ port="90002"}@node2
+
 }
 </pre></code>
