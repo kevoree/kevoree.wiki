@@ -119,7 +119,8 @@ kevScriptInterpreter.interpret(script);
 
 ### Examples
 
-1- Create two nodes a channel 
+The KevScript below shows a simple example that creates two KavaSeNode with the component FakeConsole then adds a RestGroup and SocketChannel. After, it update ports on RestGroup and SocketChannel.
+
 <pre><code>
 tblock 
 { 
