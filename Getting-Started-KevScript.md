@@ -138,3 +138,6 @@ tblock
 
 }
 </pre></code>
+
+Here is the result of the execution :
+![Runned KevscriptResult](https://github.com/dukeboard/kevoree/raw/master/kevoree-docs/wiki-pictures/runKevScript.png)
