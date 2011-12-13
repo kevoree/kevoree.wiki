@@ -22,3 +22,5 @@ The following pages will guide your first steps among the Kevoree tools and conc
 [[Programming notes|Programming notes]]
 
 [[Kev script|Kev script]]
+
+[[System Properties|Kevoree System Properties]]
