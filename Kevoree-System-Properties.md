@@ -1,7 +1,9 @@
-node.name
-node.groupType
-node.bootstrap
+**node.name**: allow to specify the name of the node you are trying to start
 
-node.log.level
+**node.groupType**: allow to specify the group type of the default group you want to start on your node
 
-node.update.timeout
+**node.bootstrap**: allow to specify the bootstrap model you want to set on your node. 
+
+**node.log.level**: allow to specify the log level of the node you are trying to start
+
+**node.update.timeout**: allow to specify the delay grant to perform an update (the delay is used for each action composing an update)
