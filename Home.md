@@ -24,3 +24,5 @@ The following pages will guide your first steps among the Kevoree tools and conc
 [[Kev script|Getting-Started-KevScript]]
 
 [[System Properties|Kevoree System Properties]]
+
+[[Third Party Management|Kevoree ThirdParty Management]]
