@@ -7,3 +7,5 @@
 **node.log.level**: allow to specify the log level of the node you are trying to start
 
 **node.update.timeout**: allow to specify the delay grant to perform an update (the delay is used for each action composing an update)
+
+**node.gui.config**: allow to specify if the config gui must appear when the standalone.gui platform is started
