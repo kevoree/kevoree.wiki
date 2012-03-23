@@ -4,7 +4,7 @@
 
 **node.bootstrap**: allow to specify the bootstrap model you want to set on your node. 
 
-**node.log.level**: allow to specify the log level of the node you are trying to start
+**kevoree.log.level**: allow to specify the log level of the Kevoree core.
 
 **node.update.timeout**: allow to specify the delay grant to perform an update (the delay is used for each action composing an update)
 
