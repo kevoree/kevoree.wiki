@@ -10,4 +10,4 @@
 
 **node.gui.config**: allow to specify if the config gui must appear when the standalone.gui platform is started
 
-**kevoree.offline : only resolve deploy unit in local respository
+**kevoree.offline** : only resolve deploy unit in local respository
