@@ -53,10 +53,7 @@ How to reconfigure dynamically a node from a model saved in a file ?
 
 ```java
         //Get a model handler reference
-        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
-        ServiceReference sr = bundleContext.getServiceReference(KevoreeModelHandlerService.class.getName());
-        modelHandler = (KevoreeModelHandlerService) bundleContext.getService(sr);
-
+        KevoreeModelHandlerService modelHandler =  this.getModelService();
         String modelFileName = "...";
         modelHandler.updateModel(KevoreeXmiHelper.load(modelFileName));
 ```
@@ -65,9 +62,7 @@ How to listen to a model reconfiguration ?
 
 ```java
         //Get a model handler reference
-        bundleContext = ((Bundle) this.getDictionary().get("osgi.bundle")).getBundleContext();
-        ServiceReference sr = bundleContext.getServiceReference(KevoreeModelHandlerService.class.getName());
-        modelHandler = (KevoreeModelHandlerService) bundleContext.getService(sr);
+        KevoreeModelHandlerService modelHandler =  this.getModelService();
 
         //Register a listener to catch the end of the first model deploy
         MyModelListener myModelListener = new MyModelListener();
