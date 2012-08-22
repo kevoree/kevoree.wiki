@@ -10,6 +10,8 @@
 
 **node.gui.config**: allow to specify if the config gui must appear when the standalone.gui platform is started
 
+**node.headless**: allow to specify the platform must be execute without gui.
+
 **kevoree.offline** : only resolve deploy unit in local respository
 
 **kcl.lazy** : activate kcl lazy loading strategy
