@@ -17,4 +17,4 @@
 **kcl.lazy** : activate kcl lazy loading strategy
 
 eg :
- java -jar KevoreeRuntime.jar -Dnode.name="dom0"
+ java -jar -Dnode.name="dom0" KevoreeRuntime.jar 
