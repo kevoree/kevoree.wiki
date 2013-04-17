@@ -15,3 +15,6 @@
 **kevoree.offline** : only resolve deploy unit in local respository
 
 **kcl.lazy** : activate kcl lazy loading strategy
+
+eg :
+ java -jar KevoreeRuntime.jar -Dnode.name="dom0"
