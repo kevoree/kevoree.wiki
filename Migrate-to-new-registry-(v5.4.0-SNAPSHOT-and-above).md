@@ -48,7 +48,7 @@ Users added as members to a namespace can also publish/modify the TypeDefinition
 </project>
 ```
  - The Kevoree Maven Plugin has been updated in order to communicate with the new registry's REST API.  
-In order for it to authenticate itself, you will have to specify a [Kevoree config file](/kevoree/kevoree-js/wiki/Kevoree-configuration-file)
+In order for it to authenticate itself, you will have to specify a [Kevoree config file](/dukeboard/kevoree/wiki/Kevoree-configuration-file)
 
 ### What does it change for the KevScript
 TypeDefinitions in v5.4.0+ are now part of a namespace. The de-facto namespace, if you do not specify one in your KevScript, it will be **kevoree**. If you want to specify another one (ie. **mynamespace**) you will have to prepend your TypeDefinition name with: `mynamespace.`
